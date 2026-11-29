@@ -1,0 +1,3 @@
+# Hugo 建置輸出，由 GitHub Actions 產生，不需提交
+public/
+.hugo_build.lock
