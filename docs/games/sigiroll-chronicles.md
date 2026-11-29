@@ -1,7 +1,7 @@
 <!--
 這是副本。正本在遊戲專案（使用者電腦上）：SixSidedSummer/docs/blog-brief.md
 由遊戲專案的 Claude 維護；遊戲有大改時，請它更新正本，再同步到這裡。
-這個 docs/ 資料夾不在 content/ 底下，Hugo 不會把它發佈到網站上。
+格式依照 docs/games/_template.md。
 -->
 
 # 《希戟羅戰記 Sigiroll Chronicles》部落格素材

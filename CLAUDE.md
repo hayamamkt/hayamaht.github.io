@@ -17,9 +17,18 @@ Hugo 部落格，主題 `hugo-theme-stack`（git submodule，在 `themes/`）。
 
 ### 遊戲相關文章
 
-- 《希戟羅戰記 Sigiroll Chronicles》：寫之前先讀 `docs/sigiroll-chronicles-brief.md`，照裡面的「對外口徑」與「不要提」清單寫。
-- 該檔是副本，正本由遊戲專案的 Claude 維護；資料不足時可以請使用者轉問遊戲那邊。
-- 發佈新文章後，把網址加到該檔的「已發佈文章」。
+寫之前先讀該遊戲的介紹檔（`docs/games/<slug>.md`），照裡面的「對外口徑」與「不要提」清單寫。
+
+**遊戲總表**
+
+| 遊戲 | 介紹檔 | 遊戲專案（正本位置） |
+|---|---|---|
+| 希戟羅戰記 Sigiroll Chronicles | `docs/games/sigiroll-chronicles.md` | 使用者電腦上的 `SixSidedSummer/`，正本 `docs/blog-brief.md` |
+
+- 介紹檔是副本，正本由各遊戲專案的 Claude 維護；資料不足時可以請使用者轉問遊戲那邊。
+- 新遊戲：照 `docs/games/_template.md` 建介紹檔，並在上表加一列。
+- 網站分類：遊戲文章的 `categories` 都用「遊戲開發」，`tags` 放遊戲英文名稱（例如 `Sigiroll Chronicles`）。
+- 發佈新文章後，把網址加到該遊戲介紹檔的「已發佈文章」。
 
 ## 發佈流程
 
