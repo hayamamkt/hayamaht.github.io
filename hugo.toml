@@ -1,4 +1,4 @@
-baseURL = 'https://hayamaht.github.io/'
+baseURL = 'https://blog.hayama.one/'
 languageCode = 'zh-tw'
 title = '葉山的部屋'
 theme = 'hugo-theme-stack'
