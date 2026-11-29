@@ -5,7 +5,7 @@ slug = 'sigiroll-chronicles'
 date = '2026-11-29T14:00:00+08:00'
 categories = ['遊戲開發']
 tags = ['Sigiroll Chronicles', '骰子遊戲', '試玩']
-image = 'battle.png'
+image = 'title.png'
 +++
 
 最近在做一款遊戲，叫《**希戟羅戰記 Sigiroll Chronicles**》。名字是 **Sigil**（印記）加上 **Roll**（擲骰），玩家都簡稱它「西羅」。
