@@ -32,6 +32,25 @@ identifier = "home"
 icon = "home"
 newTab = false
 
+# 搜尋與封存頁設為不列入清單（不進 RSS），選單須在此設定
+[[languages.zh-tw.menus.main]]
+name = "Search"
+pageRef = "/page/search"
+weight = 20
+identifier = "search"
+
+[languages.zh-tw.menus.main.params]
+icon = "search"
+
+[[languages.zh-tw.menus.main]]
+name = "Archives"
+pageRef = "/page/archives"
+weight = 30
+identifier = "archives"
+
+[languages.zh-tw.menus.main.params]
+icon = "archives"
+
 [[languages.zh-tw.menus.social]]
 identifier = "github"
 name = "GitHub"
