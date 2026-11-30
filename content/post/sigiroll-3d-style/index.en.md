@@ -8,7 +8,7 @@ tags = ['Sigiroll Chronicles', 'Dev Log', '3D']
 image = 'sigiroll3d_low.png'
 +++
 
-> This is a dev log for *Sigiroll Chronicles*, a turn-based dice battle game I'm making. You can [play it on itch.io](https://hayamamkt.itch.io/sigiroll-chronicles).
+> This is a dev log for [*Sigiroll Chronicles*](/en/p/sigiroll-chronicles/), a turn-based dice battle game I'm making.
 
 ## The starting point: "Wait… this looks fun!"
 
