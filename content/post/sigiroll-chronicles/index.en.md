@@ -22,27 +22,27 @@ A turn-based dice battle game. The twist: **your dice aren't just for fighting, 
 ## How do you play?
 
 1. **See what the enemy is planning**: at the start of each turn, you know what the enemy intends to do.
-2. **Put dice into the Dice Tower**: pick dice from your hand and place them in the "Dice Tower". There's a limit to how many fit at once.
-3. **It's about hitting the threshold, not the total**: every die that rolls at or above the threshold deals 1 damage and triggers the symbol on that die.
+2. **Put dice into the Tower**: pick dice from your hand and place them in the **Tower**. There's a limit to how many fit at once.
+3. **It's about hitting the Threshold, not the total**: every die that rolls at or above the **Threshold** deals 1 damage and triggers the symbol on that die.
 4. **Win or lose**: bring the enemy's HP to 0 and you win; hit 0 yourself and you lose. You can also run away.
 
-Dice wear down a little every time you use them, and once they're worn out, you'll need shards to repair them. Monsters drop shards, which you can also use to forge new dice.
+Dice wear down a little every time you use them, and once they're worn out, you'll need **Shards** to repair them. Monsters drop Shards, which you can also use to forge new dice.
 
-![Battle: chosen dice go into the Dice Tower, your hand is below (Chinese UI shown; the game also has English)](battle.png)
+![Battle: chosen dice go into the Tower, your hand is below (Chinese UI shown; the game also has English)](battle.png)
 
 ## My three favorite systems
 
 ### Every die has three dimensions
 
-- **Shape**: D4 to D20. More faces make it easier to hit the threshold.
-- **Symbol**: sword, shield, blood drop, explosion, curse, eye, fire, poison, lightning, meteor… more than a dozen, each with its own effect.
-- **Material**: wood, stone, iron, bone, crystal, gold, obsidian, each with its own traits and durability.
+- **Shape**: D4 to D20. More faces make it easier to hit the Threshold.
+- **Symbol**: Sword, Shield, Blood, Bomb, Curse, Eye, Fire, Poison, Lightning, Meteor… more than a dozen, each with its own effect.
+- **Material**: Wood, Stone, Iron, Bone, Crystal, Gold, Obsidian, each with its own traits and durability.
 
 Two dice can play completely differently depending on the combination.
 
 ### Your dice are your stats
 
-Your character's HP, threshold, speed, luck, and Dice Tower capacity are all "filled in" with dice. Put a die into a stat slot and your character gets stronger, but that die can't fight anymore.
+Your character's HP, Threshold, speed, luck, and Tower capacity are all "filled in" with dice. Put a die into a stat slot and your character gets stronger, but that die can't fight anymore.
 
 ![Preparation screen: stat slots on the left, details for each die on the right](loadout.png)
 
@@ -50,7 +50,7 @@ The symbols you slot in also have hidden effects. I'll leave those for you to di
 
 ### A branching stage map
 
-You start with a scarecrow, and the path splits into several routes: treants, rock golems, hedgehogs, goblins, slimes, and more. It gets harder the further right you go, with bosses like the Sun & Moon Twins and the Iron Colossus waiting for you.
+You start with a scarecrow, and the path splits into several routes: treants, rock golems, hedgehogs, goblins, slimes, and more. It gets harder the further right you go, with bosses like the Sun & Moon Twins and the Bulwark Colossus waiting for you.
 
 All the monsters are drawn in code in a flat, cute style, and each has its own attack animation.
 

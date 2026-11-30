@@ -78,13 +78,13 @@ Once that was sorted, the direction was clear. I also spotted something to watch
 With a direction set, I made a small battle screen to test it:
 
 - Portrait screen
-- A 3D **Bomber Bug** on top (a monster already in the game: round orange body, a fuse on its head)
+- A 3D **Bomb Bug** on top (a monster already in the game: round orange body, a fuse on its head)
 - The dice tray at the bottom
 - Roll an attack symbol and it hits the monster: the monster flashes white, turns red, wobbles side to side, its HP bar drops, and when it's defeated it disappears with a "pop" and bounces back
 
 ![Portrait battle prototype (before the lighting work)](sigiroll3d_before.png)
 
-I picked the Bomber Bug because it's already "a few circles stuck together", which makes it easy to turn into 3D. Turning red and having its spark grow when hit is also easy to show.
+I picked the Bomb Bug because it's already "a few circles stuck together", which makes it easy to turn into 3D. Turning red and having its spark grow when hit is also easy to show.
 
 ## Step 6: Trying AI image-to-3D
 
@@ -135,7 +135,7 @@ So I did two things:
 Tuning the light turned out much harder than I expected. It went wrong twice:
 
 - **First try**: the back light also lit up the ground, and the whole screen blew out to white 😂 Making the back light hit only the monster and dice fixed it.
-- **Second try**: the orange Bomber Bug turned **yellow**. The light was so strong the color "blew out", and the brightest parts drifted toward yellow-white. Switching to a different way of squeezing too-bright colors back into what a screen can show (AgX tone mapping) brought the orange back.
+- **Second try**: the orange Bomb Bug turned **yellow**. The light was so strong the color "blew out", and the brightest parts drifted toward yellow-white. Switching to a different way of squeezing too-bright colors back into what a screen can show (AgX tone mapping) brought the orange back.
 
 ![After the lighting work](sigiroll3d.png)
 
@@ -191,7 +191,7 @@ But lowering the camera brought new problems: the dice tray covered the monster'
 
 ## Next steps
 
-- **Give the monsters more personality**: the Bomber Bug is too clean; I need to think about adding details (a tilted pose, teeth, little accessories).
+- **Give the monsters more personality**: the Bomb Bug is too clean; I need to think about adding details (a tilted pose, teeth, little accessories).
 - **Give the battle scene a story**: you should be able to tell where the fight is happening at a glance.
 - **Find more specific references**: the overall style direction is there; next I need references for battle screen composition and monster design.
 - Decide whether characters will be 3D or black-outlined 2D, so the whole style stays consistent.
