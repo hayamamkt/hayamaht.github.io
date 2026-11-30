@@ -20,6 +20,7 @@
 - 正式名稱：《希戟羅戰記 Sigiroll Chronicles》（英文結尾有 s）
 - 試玩：https://hayamamkt.itch.io/sigiroll-chronicles
 - 問卷：https://forms.gle/inYmWGE49dwsY4sH9
+- 英文用詞（以遊戲翻譯檔為準，2026-11-30 確認）：骰塔 Tower、碎片 Shards、門檻 Threshold、日月雙子 Sun & Moon Twins、鐵壁巨像 Bulwark Colossus、炸彈蟲 Bomb Bug
 
 ## 一句話介紹
 
@@ -65,3 +66,6 @@
 ## 已發佈文章
 
 - 2026-11-29：https://blog.hayama.one/p/sigiroll-chronicles/
+  - 英文版：https://blog.hayama.one/en/p/sigiroll-chronicles/
+- 2026-11-30：https://blog.hayama.one/p/sigiroll-3d-style/（開發日誌：想把骰子遊戲變 3D）
+  - 英文版：https://blog.hayama.one/en/p/sigiroll-3d-style/
