@@ -1,3 +1,6 @@
 # Hugo 建置輸出，由 GitHub Actions 產生，不需提交
 public/
 .hugo_build.lock
+
+# Hugo 圖片與 SCSS 快取，建置時自動產生
+resources/_gen/

@@ -13,6 +13,7 @@ Hugo 部落格，主題 `hugo-theme-stack`（git submodule，在 `themes/`）。
 - Front matter 用 TOML（`+++`），參考 `content/post/sigiroll-chronicles/index.md`。
 - 網址是 `/p/<slug>/`；封面用 front matter 的 `image`。
 - `date` 不能晚於現在時間（含時區 `+08:00`），否則 Hugo 不會發佈。
+- 網站是雙語：中文 `index.md` 在根目錄（`/p/<slug>/`），英文 `index.en.md` 放同一個資料夾，網址是 `/en/p/<slug>/`，圖片兩邊共用。英文版的 `categories` 用 `Game Development`。英文版可有可無；新增選單或頁面時，`hugo.toml` 的 `languages.en` 也要一起加。
 - 截圖等檔案在使用者電腦上時，請使用者直接傳進對話。
 
 ### 遊戲相關文章
@@ -38,7 +39,7 @@ Hugo 部落格，主題 `hugo-theme-stack`（git submodule，在 `themes/`）。
 
 ## 注意事項
 
-- `public/` 是建置輸出，已加入 `.gitignore`，不要提交。
+- `public/`（建置輸出）和 `resources/_gen/`（Hugo 快取）都已加入 `.gitignore`，不要提交。
 - 本機建置要先 `git submodule update --init`；CI 用 Hugo 0.140.0 extended。
 - 搜尋、封存頁用 `hidden: true` 排除在 RSS 外；不要用 `build.list: never`（會讓側邊小工具找不到頁面）。
 - 社群選單的 Facebook、Instagram 圖示在 `assets/icons/`（主題沒內建，刪掉會讓建置失敗）。

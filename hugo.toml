@@ -4,17 +4,10 @@ title = '葉山的部屋'
 theme = 'hugo-theme-stack'
 copyright = "hayama"
 DefaultContentLanguage = "zh-tw"
-hasCJKLanguage = false
-
-# [languages.en]
-# languageName = "English"
-# title = "Example Site"
-# weight = 1
-
-# [languages.en.params.sidebar]
-# subtitle = "Example description"
+hasCJKLanguage = true
 
 [languages.zh-tw]
+languageCode = "zh-tw"
 languageName = "正體中文"
 title = "葉山的部屋"
 weight = 2
@@ -81,6 +74,75 @@ name = "Facebook"
 url = "https://www.facebook.com/hayamamkt?locale=zh_TW"
 
 [[languages.zh-tw.menus.social.params]]
+icon = "brand-facebook"
+
+# ---- English（網址在 /en/ 底下；中文維持在根目錄，舊網址不變）----
+[languages.en]
+languageCode = "en"
+languageName = "English"
+title = "Hayama's Room"
+weight = 3
+
+[languages.en.params.sidebar]
+subtitle = "I love coding. I also love riding my bike."
+
+[[languages.en.menus.main]]
+name = "Home"
+url = "/"
+weight = 10
+identifier = "home"
+
+[languages.en.menus.main.params]
+icon = "home"
+
+[[languages.en.menus.main]]
+name = "Search"
+pageRef = "/page/search"
+weight = 20
+identifier = "search"
+
+[languages.en.menus.main.params]
+icon = "search"
+
+[[languages.en.menus.main]]
+name = "Archives"
+pageRef = "/page/archives"
+weight = 30
+identifier = "archives"
+
+[languages.en.menus.main.params]
+icon = "archives"
+
+[[languages.en.menus.social]]
+identifier = "github"
+name = "GitHub"
+url = "https://github.com/hayamaht"
+
+[languages.en.menus.social.params]
+icon = "brand-github"
+
+[[languages.en.menus.social]]
+identifier = "twitter"
+name = "Twitter"
+url = "https://x.com/hayamamkt"
+
+[languages.en.menus.social.params]
+icon = "brand-twitter"
+
+[[languages.en.menus.social]]
+identifier = "instagram"
+name = "Instagram"
+url = "https://instagram.com/hayamamkt"
+
+[languages.en.menus.social.params]
+icon = "brand-instagram"
+
+[[languages.en.menus.social]]
+identifier = "facebook"
+name = "Facebook"
+url = "https://www.facebook.com/hayamamkt"
+
+[languages.en.menus.social.params]
 icon = "brand-facebook"
 
 [services.disqus]
