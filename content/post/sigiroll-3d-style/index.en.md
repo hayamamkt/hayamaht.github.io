@@ -43,7 +43,7 @@ After breaking it down, I realized it doesn't look good just because of "lightin
 
 Following those four points, the second version looked much better: a little town, a river, and woods grew around the tray.
 
-![Second version: a town, a river and woods around the tray](dice3d.png)
+![Second version: a town, a river and woods around the tray](dice3d.webp)
 
 ## Step 3: Can't say what I want? Then pick
 
@@ -58,7 +58,7 @@ So I had Claude build 4 completely different moods using the same tray:
 - **Wooden board game**: cards, coins, game pieces, like friends gathered around a table
 - **Pastel paper model**: soft colors, with trees made of folded paper cones
 
-![One tray, four moods](dice3d_compare.png)
+![One tray, four moods](dice3d_compare.webp)
 
 Picking is so much easier than imagining. Even if you can't find your favorite, you quickly learn which ones are "not it".
 
