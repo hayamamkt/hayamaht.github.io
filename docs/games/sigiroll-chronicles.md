@@ -76,3 +76,5 @@
   - 英文版：https://blog.hayama.one/en/p/sigiroll-chronicles/
 - 2026-11-30：https://blog.hayama.one/p/sigiroll-3d-style/（開發日誌：想把骰子遊戲變 3D）
   - 英文版：https://blog.hayama.one/en/p/sigiroll-3d-style/
+- 2026-12-01：https://blog.hayama.one/p/sigiroll-3d-battle/（開發日誌：把骰子戰鬥做成 3D、炸彈蟲改名炸彈怪）
+  - 英文版：https://blog.hayama.one/en/p/sigiroll-3d-battle/
