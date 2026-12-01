@@ -6,7 +6,7 @@
 
 # 《希戟羅戰記 Sigiroll Chronicles》部落格素材
 
-最後更新：2026-11-29
+最後更新：2026-12-01
 
 > **給要寫文章的 Claude（或任何人）**
 > - 這份是對外介紹遊戲用的素材。寫部落格、社群貼文前先讀這份。
@@ -63,9 +63,18 @@
 - `tests/shots/04_hub_loadout.png`：準備畫面
 - `tests/shots/monsters.png`：全部怪物一張圖（2026-11-24，可能少幾隻新怪）
 
+## 每天的開發進度
+
+- 放在 `docs/devlog/`，一天一份，檔名是日期（例如 `docs/devlog/2026-12-01.md`）。
+- 每份有「做了什麼（含為什麼）」「決定」「還沒做」。要寫某天的開發日誌文章，就讀那天的檔案。
+- 截圖：日誌提到的截圖在 `tests/shots/`（例如 3D 試作流程 `flow_all.png`）。
+- **注意**：日誌是內部筆記，會寫到上面「不要提」的東西（像六夏、假手機）。寫文章時照上面的對外口徑，那些跳過。
+
 ## 已發佈文章
 
 - 2026-11-29：https://blog.hayama.one/p/sigiroll-chronicles/
   - 英文版：https://blog.hayama.one/en/p/sigiroll-chronicles/
 - 2026-11-30：https://blog.hayama.one/p/sigiroll-3d-style/（開發日誌：想把骰子遊戲變 3D）
   - 英文版：https://blog.hayama.one/en/p/sigiroll-3d-style/
+- 2026-12-01：https://blog.hayama.one/p/sigiroll-3d-battle/（開發日誌：把骰子戰鬥做成 3D、炸彈蟲改名炸彈怪）
+  - 英文版：https://blog.hayama.one/en/p/sigiroll-3d-battle/
