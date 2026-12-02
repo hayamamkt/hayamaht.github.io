@@ -78,3 +78,5 @@
   - 英文版：https://blog.hayama.one/en/p/sigiroll-3d-style/
 - 2026-12-01：https://blog.hayama.one/p/sigiroll-3d-battle/（開發日誌：把骰子戰鬥做成 3D、炸彈蟲改名炸彈怪）
   - 英文版：https://blog.hayama.one/en/p/sigiroll-3d-battle/
+- 2026-12-02：https://blog.hayama.one/p/sigiroll-3d-monsters/（開發日誌：定案混搭畫風、怪物全面 3D 化）
+  - 英文版：https://blog.hayama.one/en/p/sigiroll-3d-monsters/
