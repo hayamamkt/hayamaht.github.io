@@ -3,7 +3,6 @@ title = '開發日誌：打開 Blender，一個晚上把怪物和背景全部換
 description = '早上收拾昨天的待修清單：特效變 3D、巨龍不再像馬、多了手機版；晚上第一次用 Blender，從骰子、哥布林開始，最後背景和全部怪物都換成新模型。'
 slug = 'sigiroll-blender'
 date = '2026-12-03T20:00:00+08:00'
-draft = true
 categories = ['遊戲開發']
 tags = ['Sigiroll Chronicles', '開發日誌', '3D', 'Blender']
 image = 'mon_blender_all.jpg'
