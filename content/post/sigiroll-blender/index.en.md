@@ -1,6 +1,6 @@
 +++
 title = 'Dev Log: Opening Blender and Replacing Every Monster and Background in One Evening'
-description = 'Morning: clearing yesterday''s to-do list, with 3D effects, a dragon that no longer looks like a horse, and a phone layout. Evening: my first time with Blender, starting with dice and a goblin and ending with every background and monster replaced.'
+description = "Morning: clearing yesterday's to-do list, with 3D effects, a dragon that no longer looks like a horse, and a phone layout. Evening: my first time with Blender, starting with dice and a goblin and ending with every background and monster replaced."
 slug = 'sigiroll-blender'
 date = '2026-12-03T20:00:00+08:00'
 categories = ['Game Development']
