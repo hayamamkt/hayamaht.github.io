@@ -45,11 +45,13 @@ After a lap around the floor, I noticed there were **quite a few games built aro
 
 I did play this one. The demo had a time limit. Nothing was wrong with the game itself, but in that short window I hadn't yet found what makes it fun.
 
-### *怪物食光*
+### *Monster Meal Time*
 
-![The 怪物食光 booth, with pixel-art key art centered on a hot pot](monster-food.jpg)
+![The Monster Meal Time booth, with pixel-art key art centered on a hot pot](monster-food.jpg)
 
-*怪物食光* (booth CC-47; the title is a pun on "monster" and "food time") is a pixel-art game, and its key art centers on a hot pot packed with ingredients. Unfortunately, once the afternoon crowd rolled in, I never got the chance to play it.
+*Monster Meal Time* (booth CC-47) is by Sunscar Games. It's a pixel-art game, and its key art centers on a hot pot packed with ingredients. Unfortunately, once the afternoon crowd rolled in, I never got the chance to play it.
+
+I didn't get to play it, but I really love their [website](https://sunscargames.com/). The whole site tells a story: as you scroll, you follow Bunbun, a little black monster, and Rock, a giant crab, as they forage for ingredients, cook up new dishes back at camp, and open for business. In the game, the food truck is strapped to Rock's back, cooking on the road, all to bring home a human girl who fell from the sky.
 
 ### Food Games, Seen by a Developer
 
