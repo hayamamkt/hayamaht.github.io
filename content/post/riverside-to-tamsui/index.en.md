@@ -1,6 +1,6 @@
 +++
 title = 'A Day of Sleeping In: A Riverside Ride, a Bowl of Ramen, and Tamsui After Dark'
-description = "The day after G-EIGHT, I slept until 7:20. A morning bike ride along the river, lunch at 雞吉家, and a last-minute trip to Tamsui that got there after dark."
+description = "The day after G-EIGHT, I slept until 7:20. A morning bike ride along the Keelung River, lunch at 雞吉家, and a last-minute trip to Tamsui that got there after dark."
 slug = 'riverside-to-tamsui'
 date = '2026-12-05T20:30:00+08:00'
 draft = true
@@ -15,7 +15,7 @@ That doesn't sound late? These days I'm used to getting up at 6:00, so for me th
 
 ## Morning: Cycling by the River
 
-After washing up and having breakfast, I went for a bike ride along the river. The weather was absurdly good, with barely a cloud in a huge blue sky.
+After washing up and having breakfast, I went for a bike ride along the **Keelung River**. The weather was absurdly good, with barely a cloud in a huge blue sky.
 
 ![Grass and river beside the riverside bike path, with a white arched cable-stayed bridge and the Grand Hotel in the distance](riverside-view.jpg)
 
