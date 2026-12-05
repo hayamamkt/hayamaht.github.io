@@ -23,7 +23,7 @@ Once inside, I went straight to this booth. It was still early, so I could sit d
 
 ![The Candy House in the Dark Forest booth, with key art of an open fairy-tale book](candy-house-booth.jpg)
 
-*Candy House in the Dark Forest* (booth CC-37) is by CHAyE, pitched as "**dark fairy tale × dessert puzzles × multi-perspective storytelling**." The demo takes about 20 minutes, and the queue is managed with numbers shown on a tablet.
+[*Candy House in the Dark Forest*](https://store.steampowered.com/app/1788060/) (booth CC-37) is by CHAyE, pitched as "**dark fairy tale × dessert puzzles × multi-perspective storytelling**." The demo takes about 20 minutes, and the queue is managed with numbers shown on a tablet.
 
 The booth was decorated with real care: dried flowers, a pinecone garland, and wooden signs, so the whole booth felt like a fairy-tale picture book. Playing the demo got you a collab dessert made with 禮子 (a dessert brand), and wishlisting the game got you a fortune-cookie character card. There was also a show-exclusive printed **dev diary** on the table for visitors to write messages in.
 
@@ -41,7 +41,7 @@ After a lap around the floor, I noticed there were **quite a few games built aro
 
 ![The MoonFete booth, its banner covered in fried chicken, bubble tea, grilled fish, and pineapple buns](moonfete.jpg)
 
-*MoonFete* (booth CC-45) asks, "What if fairy tales had night markets?" The banner's fried chicken, bubble tea, grilled fish, and pineapple buns are basically a full Taiwanese night market lineup, and a sign at the booth even said "extra cilantro, please."
+[*MoonFete*](https://store.steampowered.com/app/3214280/) (booth CC-45), by YuTuo Games, asks, "What if fairy tales had night markets?" The banner's fried chicken, bubble tea, grilled fish, and pineapple buns are basically a full Taiwanese night market lineup, and a sign at the booth even said "extra cilantro, please."
 
 I did play this one. The demo had a time limit. Nothing was wrong with the game itself, but in that short window I hadn't yet found what makes it fun.
 
@@ -49,7 +49,7 @@ I did play this one. The demo had a time limit. Nothing was wrong with the game 
 
 ![The Monster Meal Time booth, with pixel-art key art centered on a hot pot](monster-food.jpg)
 
-*Monster Meal Time* (booth CC-47) is by Sunscar Games. It's a pixel-art game, and its key art centers on a hot pot packed with ingredients. Unfortunately, once the afternoon crowd rolled in, I never got the chance to play it.
+[*Monster Meal Time*](https://store.steampowered.com/app/5542590/) (booth CC-47) is by Sunscar Games. It's a pixel-art game, and its key art centers on a hot pot packed with ingredients. Unfortunately, once the afternoon crowd rolled in, I never got the chance to play it.
 
 I didn't get to play it, but I really love their [website](https://sunscargames.com/). The whole site tells a story: as you scroll, you follow Bunbun, a little black monster, and Rock, a giant crab, as they forage for ingredients, cook up new dishes back at camp, and open for business. In the game, the food truck is strapped to Rock's back, cooking on the road, all to bring home a human girl who fell from the sky.
 
