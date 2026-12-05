@@ -3,7 +3,6 @@ title = '為了 G-EIGHT 北上：糖果屋、夜市料理，還有一整個展�
 description = '專程到台北逛 G-EIGHT 2026 遊戲展。一早排長長的隊，趁人少先玩《幽暗森林裡的糖果屋》，再逛一圈發現：今年的食物遊戲真的不少。'
 slug = 'g-eight-2026'
 date = '2026-12-04T20:00:00+08:00'
-draft = true
 categories = ['遊戲展']
 tags = ['G-EIGHT', '獨立遊戲', '逛展']
 image = 'candy-house-demo.jpg'

@@ -3,7 +3,6 @@ title = 'Heading North for G-EIGHT: A Candy House, Night Market Food, and a Whol
 description = "I went to Taipei just for the G-EIGHT 2026 game show. A huge line in the morning, an early playthrough of Candy House in the Dark Forest while it was quiet, and one big takeaway: a lot of this year's games are about food."
 slug = 'g-eight-2026'
 date = '2026-12-04T20:00:00+08:00'
-draft = true
 categories = ['Game Shows']
 tags = ['G-EIGHT', 'Indie Games', 'Game Show']
 image = 'candy-house-demo.jpg'
