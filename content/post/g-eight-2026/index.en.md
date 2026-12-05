@@ -52,6 +52,8 @@ I did play this one. The demo had a time limit. Nothing was wrong with the game 
 
 I didn't get to play it, but I really love their [website](https://sunscargames.com/). The whole site tells a story: as you scroll, you follow Bunbun, a little black monster, and Rock, a giant crab, as they forage for ingredients, cook up new dishes back at camp, and open for business. In the game, the food truck is strapped to Rock's back, cooking on the road, all to bring home a human girl who fell from the sky.
 
+Count drinks too, and the list gets even longer: [*Brews & Kings*](#brews-and-kings), which I passed later, is all about brewing, and [*A Reading Lounge at the World's End*](#reading-lounge) treats its customers to food and books.
+
 ### Food Games, Seen by a Developer
 
 Players see delicious dishes. Developers see an art request list. **Every food that appears in the game has to be drawn, one by one.** Just thinking about it is exhausting, and it made me respect these teams even more.
@@ -92,7 +94,7 @@ By SHE-MA Games, a 2D story-driven RPG (the title means "Deep in the Mist"). Aft
 
 Booth CC-100. Its Chinese title means "Zoo Survival Rules for Night-Shift Staff." It's a pixel-art game where the hero, wearing a frog hat marked "ZOO," patrols the zoo at night with a flashlight.
 
-### [*Brews & Kings*](https://store.steampowered.com/app/4845040/)
+### [*Brews & Kings*](https://store.steampowered.com/app/4845040/) {#brews-and-kings}
 
 ![The Brews & Kings booth, with a hex map on the big screen and players on handheld PCs](brews-and-kings.jpg)
 
@@ -122,7 +124,7 @@ Booth CC-79 (the title means "Screw Float City"). The hero is a Siamese cat in a
 
 Booth CC-27, by Misnomer. A story adventure about game localization, with the tagline "It's not a hero who saves the world, it's a translator!" The banner background is deliberately covered in garbled text, which probably gives anyone who's done translation work a headache.
 
-### [*A Reading Lounge at the World's End*](https://store.steampowered.com/app/5374060/)
+### [*A Reading Lounge at the World's End*](https://store.steampowered.com/app/5374060/) {#reading-lounge}
 
 ![The A Reading Lounge at the World's End booth, its banner showing an android clerk in a red apron carrying coffee](reading-lounge.jpg)
 

@@ -52,6 +52,8 @@ image = 'candy-house-demo.jpg'
 
 雖然沒玩到，但我很喜歡他們的[官網](https://sunscargames.com/)。整個網站就是一段故事：往下滑，就跟著怪物「邦邦」和大螃蟹「洛克」出門採集食材、回營地研發料理、開店營業。遊戲裡，他們把餐車綁在洛克背上，一邊趕路一邊開店，為的是送一個從天上掉下來的人類女孩回家。
 
+如果把「喝」也算進來，隊伍還會更長：後面路過的[《酒鬼與國王》](#brews-and-kings)整款都在釀酒，[《末日後書店》](#reading-lounge)則是用餐點和書香招待客人。
+
 ### 開發者看食物遊戲
 
 玩家看到的是一道道好吃的料理，開發者看到的卻是一張美術需求清單。**遊戲裡用到的每一種食物，都得一個一個畫出來**。光想就覺得辛苦，也更佩服這些團隊了。
@@ -92,7 +94,7 @@ SHE-MA Games 的作品，2D 敘事向 RPG。災厄過後，世界被迷霧分割
 
 CC-100。像素風格，主角戴著寫了「ZOO」的青蛙帽，拿著手電筒在夜晚的動物園值班。
 
-### [《酒鬼與國王 Brews & Kings》](https://store.steampowered.com/app/4845040/)
+### [《酒鬼與國王 Brews & Kings》](https://store.steampowered.com/app/4845040/) {#brews-and-kings}
 
 ![《酒鬼與國王》攤位，大螢幕上是六角格地圖，試玩者拿著掌機在玩](brews-and-kings.jpg)
 
@@ -122,7 +124,7 @@ CC-79。主角是一隻披著紅色斗篷的暹羅貓，2D 橫向動作遊戲，
 
 CC-27，名不思議製作組（Misnomer）的作品。以「遊戲本地化」為題材的劇情冒險，標語是「拯救世界的不是勇者，而是譯者！」看板背景故意放滿亂碼，做過翻譯的人看了大概會頭痛。
 
-### [《末日後書店 A Reading Lounge at the World's End》](https://store.steampowered.com/app/5374060/)
+### [《末日後書店 A Reading Lounge at the World's End》](https://store.steampowered.com/app/5374060/) {#reading-lounge}
 
 ![《末日後書店》攤位，看板上是穿紅色圍裙、端著咖啡的仿生人店員](reading-lounge.jpg)
 
