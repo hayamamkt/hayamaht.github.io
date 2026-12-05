@@ -3,7 +3,6 @@ title = '睡過頭的一天：河濱騎車、一碗拉麵，和天黑才到的�
 description = '逛完 G-EIGHT 的隔天，睡到七點二十。早上去基隆河河濱騎腳踏車，中午吃雞吉家，下午臨時起意去淡水，結果到的時候天已經黑了。'
 slug = 'riverside-to-tamsui'
 date = '2026-12-05T20:30:00+08:00'
-draft = true
 categories = ['生活']
 tags = ['台北', '淡水', '單車', '拉麵']
 image = 'tamsui-bridge.jpg'

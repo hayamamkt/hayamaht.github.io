@@ -3,7 +3,6 @@ title = 'A Day of Sleeping In: A Riverside Ride, a Bowl of Ramen, and Tamsui Aft
 description = "The day after G-EIGHT, I slept until 7:20. A morning bike ride along the Keelung River, lunch at 雞吉家, and a last-minute trip to Tamsui that got there after dark."
 slug = 'riverside-to-tamsui'
 date = '2026-12-05T20:30:00+08:00'
-draft = true
 categories = ['Life']
 tags = ['Taipei', 'Tamsui', 'Cycling', 'Ramen']
 image = 'tamsui-bridge.jpg'
