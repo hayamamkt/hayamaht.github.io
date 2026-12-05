@@ -58,6 +58,76 @@ Players see delicious dishes. Developers see an art request list. **Every food t
 
 Playing *MoonFete* also got me thinking: a show demo only lasts a few minutes, and getting players to taste the "fun" in those few minutes is a craft all its own.
 
+## Other Booths I Passed By
+
+I didn't play any of these. I just watched other people play and snapped a photo. The descriptions are based on the booth signs and Steam pages.
+
+### *綠幕影帝 Indie Green*
+
+![The Indie Green booth, its banner showing a character in a motion-capture suit mid flying kick](indie-green.jpg)
+
+Booth CC-82, by SEVEN FILMS. The hero wears a full motion-capture suit, and the banner spells out how to play: study the script, follow the director's cues, nail the performance… or go off-script and improvise?
+
+### [*YARETA*](https://store.steampowered.com/app/3230380/)
+
+![The YARETA booth, with a tower under a blue sky and a traveler carrying a huge backpack](yareta.jpg)
+
+Booth CC-94, by Mariana Games. An open-world adventure where you play an investigator for the World Library, swinging through the sky on ropes that reach all the way up to the clouds.
+
+### *Over My Dead Body*
+
+![The Over My Dead Body booth, its banner showing a drunk office worker running with a beer](over-my-dead-body.jpg)
+
+Booth CC-95. The banner shows an office worker clutching a beer can and staggering down the road, next to a sign that reads "BEER RUN." The demo looked like a 2D side-scrolling platformer.
+
+### [*迷霧深處*](https://store.steampowered.com/app/3891170/)
+
+![The 迷霧深處 booth, with a staff member explaining the game to a player](mist-depths.jpg)
+
+By SHE-MA Games, a 2D story-driven RPG (the title means "Deep in the Mist"). After a catastrophe, the world is split apart by mist, and a girl named Ruoxi walks into it to find a way to undo the disaster. When I passed by, a staff member was standing next to a player, walking them through the game.
+
+### *Zoo Survival Rules*
+
+![The Zoo Survival Rules booth, its banner showing a zookeeper in a frog hat marked ZOO, holding a flashlight](zoo-survival.jpg)
+
+Booth CC-100. Its Chinese title means "Zoo Survival Rules for Night-Shift Staff." It's a pixel-art game where the hero, wearing a frog hat marked "ZOO," patrols the zoo at night with a flashlight.
+
+### [*Brews & Kings*](https://store.steampowered.com/app/4845040/)
+
+![The Brews & Kings booth, with a hex map on the big screen and players on handheld PCs](brews-and-kings.jpg)
+
+Booth CC-67, by Scarlet Engineering. A city builder about brewing on an island and slowly linking workshops into a production chain. Once the brew is ready, the workers want it, the merchants want it, even the queen wants it, and you can't keep everyone happy. The demo area had several handhelds to play on.
+
+### *魔石裂隙 Shardrift*
+
+![The Shardrift booth, with a stack of Red Bull cans on the table](shardrift.jpg)
+
+Booth CC-64. The booth ran a "Boss Challenge": beat the final boss and get a free can of Red Bull. There really was a whole stack of them on the table.
+
+### *Overstare*
+
+![The Overstare booth, its banner a huge bloodshot eye](overstare.jpg)
+
+Booth CC-19. The banner is a huge bloodshot eye with a hallway reflected in its pupil. The demo showed a first-person room with a red-eyed goat head on the wall, and a dialogue box saying, roughly, "You've had a lot to drink. Time to go relieve yourself." There were also three mandarin oranges sitting in front of the screen.
+
+### *螺釘浮城*
+
+![The 螺釘浮城 booth, its banner showing a Siamese cat in a red cloak](screw-city.jpg)
+
+Booth CC-79 (the title means "Screw Float City"). The hero is a Siamese cat in a red cloak, it's a 2D side-scrolling action game, and the banner has a graffiti-like brushstroke style.
+
+### [*Crazy Localization*](https://store.steampowered.com/app/4515090/)
+
+![The Crazy Localization booth, its banner background covered in garbled text](crazy-localization.jpg)
+
+Booth CC-27, by Misnomer. A story adventure about game localization, with the tagline "It's not a hero who saves the world, it's a translator!" The banner background is deliberately covered in garbled text, which probably gives anyone who's done translation work a headache.
+
+### [*A Reading Lounge at the World's End*](https://store.steampowered.com/app/5374060/)
+
+![The A Reading Lounge at the World's End booth, its banner showing an android clerk in a red apron carrying coffee](reading-lounge.jpg)
+
+By STORIA GAMES. After a perfect AI suddenly shuts down, the world falls into chaos. You play a bookstore manager who, together with an android partner, listens to customers' stories and gives them a moment's rest with food and books.
+
 ## Afterword
 
 I also got to meet up with a friend that day. Right after we said goodbye, I had to hurry off because my bus was about to arrive. By the time I reached another friend's place it was 10 p.m., so I showered, got settled, and went straight to bed.
