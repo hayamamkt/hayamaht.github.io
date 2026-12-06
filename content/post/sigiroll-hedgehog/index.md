@@ -3,14 +3,15 @@ title = '開發日誌：把刺蝟捏成麻糬，骷髏第一版翻車'
 description = '3D 怪物開始一隻一隻修。先定下「希戟羅風」的五條規則，刺蝟改成軟軟的麻糬，會縮成球、有四種表情，腳改了四次；第二隻骷髏拿著會咬人的花，結果第一版「完全不行」。'
 slug = 'sigiroll-hedgehog'
 date = '2026-12-06T21:30:00+08:00'
-draft = true
 categories = ['遊戲開發']
 tags = ['Sigiroll Chronicles', '開發日誌', '3D', 'Blender']
 +++
 
 > 這篇是《[希戟羅戰記 Sigiroll Chronicles](/p/sigiroll-chronicles/)》的開發日誌。上一篇在這裡：[打開 Blender，一個晚上把怪物和背景全部換掉](/p/sigiroll-blender/)。
 
-上一篇把全部怪物都換成了 Blender 模型。換是換完了，但每一隻都還很「普通」。
+前兩天在台北[逛 G-EIGHT](/p/g-eight-2026/)、[騎車晃到淡水](/p/riverside-to-tamsui/)。今天早上吃完早餐，跟朋友聊了一會兒，就去搭車了。玩了兩天，該回來做遊戲了 🎲
+
+上一篇開發日誌，把全部怪物都換成了 Blender 模型。換是換完了，但每一隻都還很「普通」。
 
 所以今天開始，**一隻一隻修**。第一隻是刺蝟，第二隻是骷髏。
 
