@@ -82,3 +82,5 @@
   - 英文版：https://blog.hayama.one/en/p/sigiroll-3d-monsters/
 - 2026-12-03：https://blog.hayama.one/p/sigiroll-blender/（開發日誌：用 Blender 把怪物和背景全部換掉）
   - 英文版：https://blog.hayama.one/en/p/sigiroll-blender/
+- 2026-12-06：https://blog.hayama.one/p/sigiroll-hedgehog/（開發日誌：定下希戟羅風、刺蝟修成麻糬、骷髏第一版翻車）
+  - 英文版：https://blog.hayama.one/en/p/sigiroll-hedgehog/

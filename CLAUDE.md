@@ -15,6 +15,17 @@ Hugo 部落格，主題 `hugo-theme-stack`（git submodule，在 `themes/`）。
 - `date` 不能晚於現在時間（含時區 `+08:00`），否則 Hugo 不會發佈。
 - 網站是雙語：中文 `index.md` 在根目錄（`/p/<slug>/`），英文 `index.en.md` 放同一個資料夾，網址是 `/en/p/<slug>/`，圖片兩邊共用。英文版的 `categories` 用 `Game Development`。英文版可有可無；新增選單或頁面時，`hugo.toml` 的 `languages.en` 也要一起加。
 - 截圖等檔案在使用者電腦上時，請使用者直接傳進對話。
+- iPhone 照片靠 EXIF 標記旋轉，Hugo 縮圖不會套用（封面會躺著）。放進文章前先把像素轉正、拿掉 EXIF（例如 Pillow 的 `ImageOps.exif_transpose` 後不帶 EXIF 存檔），並確認沒有 GPS 定位資訊。
+
+### 每天一篇
+
+- 使用者希望每天寫一篇，主題不限：平常是開發紀錄，有時是出門、找朋友聊天等生活記事。
+- 當天的事寫成當天的一篇，不要補進前一天的文章。
+
+### 生活文章
+
+- `categories` 用「生活」，英文版用 `Life`；`tags` 放地點、活動等（例如 `台北`、`淡水`、`單車`）。
+- 照片看不出名稱的地點（河、橋、店）不要自己猜，問使用者或不寫。
 
 ### 遊戲相關文章
 
