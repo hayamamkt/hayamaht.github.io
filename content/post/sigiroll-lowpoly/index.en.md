@@ -6,7 +6,6 @@ date = '2026-12-07T18:45:00+08:00'
 image = 'skel_low_face.jpg'
 categories = ['Game Development']
 tags = ['Sigiroll Chronicles', 'Dev Log', '3D', 'Blender', 'Low Poly']
-draft = true
 +++
 
 > This is a dev log for [*Sigiroll Chronicles*](/en/p/sigiroll-chronicles/), a turn-based dice battle game I'm making. The previous entry: [Squishing the Hedgehog into Mochi, and a Skeleton That Flopped](/en/p/sigiroll-hedgehog/).
@@ -95,6 +94,8 @@ Only yesterday I'd decided that "everything is soft," and today the skeleton bro
 - At first the knee bend was too small to notice when zoomed out, so I made it bigger.
 - With the bigger bend, the skeleton looked like it was slowly sinking into the floor: as the shin bent back, the boot tilted with it and the toe poked into the ground. An ankle joint fixed that, so the boots always stay flat.
 - The stem trailing on the ground also floated up and down with the body, which looked odd. So the stem was split in two: the part around the spine follows the body, and the part on the ground stays on the ground.
+
+![Slightly bent knees (side view)](skel_knee_side.jpg)
 
 ### Real Holes
 

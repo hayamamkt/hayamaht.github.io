@@ -6,7 +6,6 @@ date = '2026-12-07T18:45:00+08:00'
 image = 'skel_low_face.jpg'
 categories = ['遊戲開發']
 tags = ['Sigiroll Chronicles', '開發日誌', '3D', 'Blender', 'Low Poly']
-draft = true
 +++
 
 > 這篇是《[希戟羅戰記 Sigiroll Chronicles](/p/sigiroll-chronicles/)》的開發日誌。上一篇在這裡：[把刺蝟捏成麻糬，骷髏第一版翻車](/p/sigiroll-hedgehog/)。
@@ -95,6 +94,8 @@ draft = true
 - 一開始膝蓋彎太小，縮小看根本看不出在動，改大一點。
 - 改大之後，骷髏看起來像慢慢陷進地板：小腿往後彎時靴子跟著斜，腳尖戳進地裡。加上腳踝關節，靴子永遠平平踩地。
 - 拖在地上的花莖也會跟著身體上下浮動，很怪。所以花莖拆兩段：纏脊椎那段跟著身體，拖地那段一直貼著地。
+
+![膝蓋微彎（側面）](skel_knee_side.jpg)
 
 ### 真的挖洞
 
