@@ -145,7 +145,7 @@ This is the weirdest crowd: a mantis swordsman, a thousand-eyed monster, a clock
 
 ### Final batch: the bosses
 
-Big Bomb Bug, Bomb Bug King, Slime King, Sun & Moon Twins, the dragon, the Void Mist, and the Bulwark Colossus. Bosses need a few tricks of their own:
+Big Bomb Monster, Bomb Monster King, Slime King, Sun & Moon Twins, the dragon, the Void Mist, and the Bulwark Colossus. Bosses need a few tricks of their own:
 
 - **The dragon**: **takes flight** when its HP drops to half.
 - **The Void Mist**: **gets smaller the more you hit it**.
@@ -177,7 +177,7 @@ The cause: every time a scene reloaded, it reset the window size. Now it's only 
 ## Next steps
 
 - Symbol effects are still 2D pixel art and don't fit the 3D look. They need redoing.
-- A few monsters could use some polish: the mantis swordsman's head is too small, the dragon **looks a bit like a horse** 🐴, and the Bomb Bug King's crown is hidden behind the text above its head.
+- A few monsters could use some polish: the mantis swordsman's head is too small, the dragon **looks a bit like a horse** 🐴, and the Bomb Monster King's crown is hidden behind the text above its head.
 - I'm still deciding whether to use Blender to sculpt more detailed monsters.
 
 ---

@@ -1,6 +1,6 @@
 +++
 title = 'Dev Log: Makeover Day at the Monster Clinic'
-description = 'The scarecrow learns to glide, the slime turns into a see-through lava lamp, the dirty goblin cradles its stolen swords, the mimic pretends to be a plain old chest, and the Bomb Bug gets a head tilt and a bow-legged stance. Plus the desktop version finally lies down sideways.'
+description = 'The scarecrow learns to glide, the slime turns into a see-through lava lamp, the dirty goblin cradles its stolen swords, the mimic pretends to be a plain old chest, and the Bomb Monster gets a head tilt and a bow-legged stance. Plus the desktop version finally lies down sideways.'
 slug = 'sigiroll-monster-clinic'
 date = '2026-12-08T21:30:00+08:00'
 image = 'mimic_attack.jpg'
@@ -12,7 +12,7 @@ tags = ['Sigiroll Chronicles', 'Dev Log', '3D', 'Blender', 'Low Poly']
 
 Yesterday I made a decision that sounded breezy and turned out to be brutal: **every monster goes low poly, and nobody bounces anymore.**
 
-Easy to say. In practice it means dragging each monster into Blender one at a time, shaving off faces and redoing the animations. So today the monster cosmetic clinic was open for business. On the appointment list: the scarecrow, the slime, the mimic, the Bomb Bug, and one dirty goblin in need of a "deep clean." During the break I also turned the whole desktop version 90 degrees.
+Easy to say. In practice it means dragging each monster into Blender one at a time, shaving off faces and redoing the animations. So today the monster cosmetic clinic was open for business. On the appointment list: the scarecrow, the slime, the mimic, the Bomb Monster, and one dirty goblin in need of a "deep clean." During the break I also turned the whole desktop version 90 degrees.
 
 Next patient, please.
 
@@ -116,9 +116,9 @@ The tongue is split into 9 segments so it can flail this disgustingly (that's a 
 ![Mimic: from plain chest to drooling mouth](mimic_attack.jpg)
 ![Mimic death: the lid clamps the tongue](mimic_die.jpg)
 
-## Bomb Bug: the head tilt
+## Bomb Monster: the head tilt
 
-The last patient was the Bomb Bug. The change list read like a styling session:
+The last patient was the Bomb Monster. The change list read like a styling session:
 
 - The lid and fuse tilt 30 degrees to the right, **but the face stays straight** (the skull, eye patch and eyes don't tilt).
 - A thicker fuse: a twisted, five-sided tube.
@@ -126,13 +126,13 @@ The last patient was the Bomb Bug. The change list read like a styling session:
 
 At idle, the fuse sways side to side, and it shakes extra fast during the countdown. To attack, it pulls a leg all the way back, leans its body forward, then kicks: the whole thing tips back, lunges forward, hops, and wobbles when it lands.
 
-![Bomb Bug kick](bomber_attack.jpg)
+![Bomb Monster kick](bomber_attack.jpg)
 
 The kick had a problem: the top of the leg poked out of the back of the body, like a broken bone. The fix was splitting the leg in two. The lower half with the shoe does the kicking, and the upper half rotates the opposite way so it always stays straight inside the body. To catch issues like this, I added a side-view option to the screenshot tool.
 
-The Bomb Bug King's crown went low poly too. Head tilt + bow legs + crown gives it a real "I'm a big deal, my legs are just a little short" energy.
+The Bomb Monster King's crown went low poly too. Head tilt + bow legs + crown gives it a real "I'm a big deal, my legs are just a little short" energy.
 
-![The Bomb Bug and the Bomb Bug King](bomber_pair.jpg)
+![The Bomb Monster and the Bomb Monster King](bomber_pair.jpg)
 
 ## Today's decisions
 
