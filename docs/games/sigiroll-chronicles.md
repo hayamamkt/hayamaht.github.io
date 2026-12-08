@@ -86,3 +86,5 @@
   - 英文版：https://blog.hayama.one/en/p/sigiroll-hedgehog/
 - 2026-12-07：https://blog.hayama.one/p/sigiroll-lowpoly/（開發日誌：骷髏重做成食人花安全帽、全部怪物改低面數、哥布林偷竊）
   - 英文版：https://blog.hayama.one/en/p/sigiroll-lowpoly/
+- 2026-12-08：https://blog.hayama.one/p/sigiroll-monster-clinic/（開發日誌：稻草人、史萊姆、骯髒哥布林、寶箱怪、炸彈怪改低面數，桌機版改橫的）
+  - 英文版：https://blog.hayama.one/en/p/sigiroll-monster-clinic/
