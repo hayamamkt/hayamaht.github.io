@@ -84,3 +84,5 @@
   - 英文版：https://blog.hayama.one/en/p/sigiroll-blender/
 - 2026-12-06：https://blog.hayama.one/p/sigiroll-hedgehog/（開發日誌：定下希戟羅風、刺蝟修成麻糬、骷髏第一版翻車）
   - 英文版：https://blog.hayama.one/en/p/sigiroll-hedgehog/
+- 2026-12-07：https://blog.hayama.one/p/sigiroll-lowpoly/（開發日誌：骷髏重做成食人花安全帽、全部怪物改低面數、哥布林偷竊）
+  - 英文版：https://blog.hayama.one/en/p/sigiroll-lowpoly/

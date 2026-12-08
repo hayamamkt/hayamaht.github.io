@@ -78,7 +78,7 @@ Take the slime:
 
 ## The Bomb Bug gets a makeover (and a new name)
 
-Last time I also said the monsters were too "clean" and lacked personality. So I took the round orange **Bomb Bug** from the last post and rebuilt it from scratch, based on a reference image. By the end it didn't look like a bug at all, so it's **getting a new name** too (the old name is still in the screenshots, please pretend you didn't see it 🙈):
+Last time I also said the monsters were too "clean" and lacked personality. So I took the round orange **Bomb Bug** from the last post and rebuilt it from scratch, based on a reference image. By the end it didn't look like a bug at all, so it's **getting a new name** too: **Bomb Monster** (the old name is still in the screenshots, please pretend you didn't see it 🙈):
 
 - A black bomb body with a white skull on it.
 - An orange blindfold, with only a pair of **glowing yellow eyes** peeking out.
