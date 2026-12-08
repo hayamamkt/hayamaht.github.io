@@ -6,7 +6,7 @@
 
 # 《希戟羅戰記 Sigiroll Chronicles》部落格素材
 
-最後更新：2026-12-01
+最後更新：2026-12-08
 
 > **給要寫文章的 Claude（或任何人）**
 > - 這份是對外介紹遊戲用的素材。寫部落格、社群貼文前先讀這份。
@@ -20,7 +20,7 @@
 - 正式名稱：《希戟羅戰記 Sigiroll Chronicles》（英文結尾有 s）
 - 試玩：https://hayamamkt.itch.io/sigiroll-chronicles
 - 問卷：https://forms.gle/inYmWGE49dwsY4sH9
-- 英文用詞（以遊戲翻譯檔為準，2026-11-30 確認）：骰塔 Tower、碎片 Shards、門檻 Threshold、日月雙子 Sun & Moon Twins、鐵壁巨像 Bulwark Colossus、炸彈蟲 Bomb Bug
+- 英文用詞（以遊戲翻譯檔為準，2026-11-30 確認）：骰塔 Tower、碎片 Shards、門檻 Threshold、日月雙子 Sun & Moon Twins、鐵壁巨像 Bulwark Colossus、炸彈怪 Bomb Monster、大炸彈怪 Big Bomb Monster、炸彈怪王 Bomb Monster King（12/8 從「炸彈蟲 Bomb Bug」改名）
 
 ## 一句話介紹
 
@@ -86,3 +86,5 @@
   - 英文版：https://blog.hayama.one/en/p/sigiroll-hedgehog/
 - 2026-12-07：https://blog.hayama.one/p/sigiroll-lowpoly/（開發日誌：骷髏重做成食人花安全帽、全部怪物改低面數、哥布林偷竊）
   - 英文版：https://blog.hayama.one/en/p/sigiroll-lowpoly/
+- 2026-12-08：https://blog.hayama.one/p/sigiroll-monster-clinic/（開發日誌：稻草人、史萊姆、骯髒哥布林、寶箱怪、炸彈怪改低面數，桌機版改橫的）
+  - 英文版：https://blog.hayama.one/en/p/sigiroll-monster-clinic/
