@@ -88,3 +88,5 @@
   - 英文版：https://blog.hayama.one/en/p/sigiroll-lowpoly/
 - 2026-12-08：https://blog.hayama.one/p/sigiroll-monster-clinic/（開發日誌：稻草人、史萊姆、骯髒哥布林、寶箱怪、炸彈怪改低面數，桌機版改橫的）
   - 英文版：https://blog.hayama.one/en/p/sigiroll-monster-clinic/
+- 2026-12-09：https://blog.hayama.one/p/sigiroll-new-tricks/（開發日誌：巨大寶箱怪、狂暴哥布林換新造型＋新招保密，黑線改只描外框，樹精改低面數）
+  - 英文版：https://blog.hayama.one/en/p/sigiroll-new-tricks/
