@@ -90,3 +90,5 @@
   - 英文版：https://blog.hayama.one/en/p/sigiroll-monster-clinic/
 - 2026-12-09：https://blog.hayama.one/p/sigiroll-new-tricks/（開發日誌：巨大寶箱怪、狂暴哥布林換新造型＋新招保密，黑線改只描外框，樹精改低面數）
   - 英文版：https://blog.hayama.one/en/p/sigiroll-new-tricks/
+- 2026-12-10：https://blog.hayama.one/p/sigiroll-rock-golem/（開發日誌：骷髏散成骨頭堆＋捕蠅草逃走、樹精改成四種樹、石怪轉生成石頭人）
+  - 英文版：https://blog.hayama.one/en/p/sigiroll-rock-golem/
