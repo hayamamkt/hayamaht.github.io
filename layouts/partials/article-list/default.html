@@ -1,0 +1,36 @@
+{{- /*
+    首頁文章卡片（覆寫主題 article-list/default.html）
+    1. 從封面挑最鮮豔的顏色（太亮、太暗的跳過）當 --cover-color，給漸層和標籤用
+    2. 卡片底部顯示標籤
+*/ -}}
+{{ $image := partialCached "helper/image" (dict "Context" . "Type" "articleList") .RelPermalink "articleList" }}
+
+{{- /* 封面主色依彩度排序，取最鮮豔的一個 */ -}}
+{{ $candidates := slice }}
+{{ with $image.resource }}
+    {{ range .Colors }}
+        {{ if and (ge .Luminance 0.08) (le .Luminance 0.7) }}
+            {{ $hex := strings.TrimPrefix "#" .ColorHex }}
+            {{ $r := int (printf "0x%s" (substr $hex 0 2)) }}
+            {{ $g := int (printf "0x%s" (substr $hex 2 2)) }}
+            {{ $b := int (printf "0x%s" (substr $hex 4 2)) }}
+            {{ $chroma := sub (math.Max $r $g $b) (math.Min $r $g $b) }}
+            {{ $candidates = $candidates | append (dict "hex" .ColorHex "chroma" $chroma) }}
+        {{ end }}
+    {{ end }}
+{{ end }}
+{{ $candidates = sort $candidates "chroma" "desc" }}
+{{ $color1 := (index $candidates 0).hex | default "" }}
+
+<article class="{{ if $image.exists }}has-image{{ end }}"
+    {{- with $color1 }} style="--cover-color: {{ . | safeCSS }};"{{ end }}>
+    {{ partial "article/components/header" . }}
+
+    {{ with .GetTerms "tags" }}
+    <footer class="article-list-tags">
+        {{ range . }}
+            <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
+        {{ end }}
+    </footer>
+    {{ end }}
+</article>
