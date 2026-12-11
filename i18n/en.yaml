@@ -3,3 +3,9 @@ list:
     page:
         one: "{{ .Count }} post"
         other: "{{ .Count }} posts"
+
+# 側邊欄 itch.io 小部件標題（layouts/partials/widget/itchio.html）
+widget:
+    itchio:
+        title:
+            other: My Games

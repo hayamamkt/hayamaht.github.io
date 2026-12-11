@@ -1,0 +1,29 @@
+{{- /*
+    側邊欄 itch.io 遊戲小部件（方形版）
+    淺色、深色各放一個 iframe，依網站的 data-scheme 只顯示一個；
+    用 loading="lazy"，被隱藏的那個不會載入。
+
+    參數（hugo.toml 的 [params.widgets.homepage.params]）：
+      id   itch.io 的 embed 編號（發布 → Widget 的程式碼裡 itch.io/embed/ 後面的數字）
+      url  遊戲頁網址（iframe 載不出來時的備用連結）
+      name 遊戲名稱（備用連結文字）
+*/ -}}
+{{- $p := .Params -}}
+{{- $base := printf "https://itch.io/embed/%v?square=1&link_color=2a8c82" $p.id -}}
+{{- $themes := dict
+    "light" "bg_color=ffffff&fg_color=222222&border_color=dfe6e5"
+    "dark"  "bg_color=283130&fg_color=eeeeee&border_color=3a4544"
+-}}
+<section class="widget itchio">
+    <div class="widget-icon">
+        {{ partial "helper/icon" "device-gamepad" }}
+    </div>
+    <h2 class="widget-title section-title">{{ T "widget.itchio.title" }}</h2>
+
+    {{ range $scheme, $colors := $themes }}
+        <iframe class="itchio-embed itchio-{{ $scheme }}" src="{{ printf "%s&%s" $base $colors }}"
+            title="{{ $p.name }}" loading="lazy" frameborder="0">
+            <a href="{{ $p.url }}">{{ $p.name }}</a>
+        </iframe>
+    {{ end }}
+</section>
