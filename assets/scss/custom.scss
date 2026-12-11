@@ -207,6 +207,13 @@ $tagPalette:
 }
 
 /* ---------- 側邊欄 itch.io 小部件（layouts/partials/widget/itchio.html） ---------- */
+// 用 gap 隔開各款遊戲，隱藏的 iframe（display: none）不佔空間
+.itchio-games {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
 .itchio-embed {
     display: block;
     width: 100%;
