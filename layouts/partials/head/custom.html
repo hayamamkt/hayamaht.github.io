@@ -1,0 +1,20 @@
+{{- /*
+    分類頁、標籤頁頂端的卡片（.section-card）套用對應顏色
+    - 分類：content/categories/<分類>/_index*.md 的 style（實心色）
+    - 標籤：helper/tag-colors 的顏色編號（淡底＋左側色條，樣式在 custom.scss 的 .section-card）
+*/ -}}
+{{- if eq .Kind "term" -}}
+    {{- if eq .Data.Plural "categories" -}}
+        {{- with .Params.style -}}
+            <style>
+                .section-card { --section-bg: {{ .background | safeCSS }}; --section-text: {{ .color | safeCSS }}; }
+            </style>
+        {{- end -}}
+    {{- else if eq .Data.Plural "tags" -}}
+        {{- $tagColors := partialCached "helper/tag-colors" . site.Language.Lang -}}
+        {{- $colorIndex := index $tagColors .RelPermalink | default 0 -}}
+        <style>
+            .section-card { --section-tag-color: var(--tag-color-{{ $colorIndex }}); --section-tag-border: 6px; }
+        </style>
+    {{- end -}}
+{{- end -}}
