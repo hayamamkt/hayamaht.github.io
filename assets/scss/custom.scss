@@ -153,3 +153,34 @@
         }
     }
 }
+
+/* ---------- 側邊欄標籤雲：依順序輪流配色（索引由 layouts/partials/widget/tag-cloud.html 算） ---------- */
+$tagPalette: #2a8c82, #e3a23b, #d9675b, #4a8fc7, #8a6fc0, #6aa84f, #d46a9a, #5f7d95;
+
+.tagsCloud .tagCloud-tags a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    box-shadow: none;
+    background-color: color-mix(in srgb, var(--tag-color) 16%, var(--card-background));
+    transition: background-color 0.3s ease;
+
+    &::before {
+        content: "";
+        width: 7px;
+        height: 7px;
+        border-radius: 50%;
+        background-color: var(--tag-color);
+    }
+
+    &:hover {
+        box-shadow: none;
+        background-color: color-mix(in srgb, var(--tag-color) 30%, var(--card-background));
+    }
+
+    @for $i from 1 through length($tagPalette) {
+        &.tag-color-#{$i - 1} {
+            --tag-color: #{nth($tagPalette, $i)};
+        }
+    }
+}
