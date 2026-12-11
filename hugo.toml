@@ -322,10 +322,20 @@ type = "tag-cloud"
 [[params.widgets.homepage]]
 type = "itchio"
 
-  [params.widgets.homepage.params]
-  id = 5472191
-  url = "https://hayamamkt.itch.io/sigiroll-chronicles"
-  name = "希戟羅戰記 Sigiroll Chronicles"
+    [[params.widgets.homepage.params.games]]
+    id = 5472191
+    url = "https://hayamamkt.itch.io/sigiroll-chronicles"
+    name = "希戟羅戰記 Sigiroll Chronicles"
+
+    [[params.widgets.homepage.params.games]]
+    id = 4776241
+    url = "https://hayamamkt.itch.io/not-in-the-job-description"
+    name = "Not in the Job Description 任務說明沒寫這個，這份工作要了我的命"
+
+    [[params.widgets.homepage.params.games]]
+    id = 4554348
+    url = "https://hayamamkt.itch.io/breakout-fever-forever"
+    name = "Breakout Fever Forever"
 
 [[params.widgets.page]]
 type = "toc"

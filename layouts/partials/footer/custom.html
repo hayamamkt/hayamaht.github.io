@@ -1,0 +1,18 @@
+{{- /*
+    右側欄比視窗高時（例如放了好幾個 itch.io 小部件），主題的 sticky top: 0
+    會讓底部永遠看不到。改成：先跟著頁面捲到底部露出來，再黏住。
+    做法：top = min(0, 視窗高 − 側欄高)。
+*/ -}}
+<script>
+    (() => {
+        const sidebar = document.querySelector(".right-sidebar.sticky");
+        if (!sidebar) return;
+
+        const updateTop = () => {
+            sidebar.style.top = `${Math.min(0, window.innerHeight - sidebar.offsetHeight)}px`;
+        };
+
+        new ResizeObserver(updateTop).observe(sidebar);
+        window.addEventListener("resize", updateTop);
+    })();
+</script>
