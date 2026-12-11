@@ -169,7 +169,38 @@ $tagPalette:
 
     @for $i from 1 through length($tagPalette) {
         &.tag-color-#{$i - 1} {
-            --tag-color: #{nth($tagPalette, $i)};
+            --tag-color: var(--tag-color-#{$i - 1});
         }
     }
+}
+
+// 調色盤也做成 CSS 變數，給標籤頁頂端卡片用（見 layouts/partials/head/custom.html）
+:root {
+    @for $i from 1 through length($tagPalette) {
+        --tag-color-#{$i - 1}: #{nth($tagPalette, $i)};
+    }
+}
+
+/* ---------- 分類頁、標籤頁頂端卡片（顏色變數由 layouts/partials/head/custom.html 注入） ---------- */
+.section-card {
+    // 分類：實心色
+    background-color: var(--section-bg, var(--card-background));
+
+    .section-term,
+    .section-count {
+        color: var(--section-text, var(--card-text-color-main));
+    }
+
+    .section-count {
+        opacity: 0.8;
+    }
+}
+
+// 標籤：淡底＋左側色條（只有標籤頁會設定 --section-tag-color）
+.section-card {
+    border-inline-start: var(--section-tag-border, 0) solid var(--section-tag-color, transparent);
+    background-image: linear-gradient(
+        color-mix(in srgb, var(--section-tag-color, transparent) 18%, transparent),
+        color-mix(in srgb, var(--section-tag-color, transparent) 18%, transparent)
+    );
 }
