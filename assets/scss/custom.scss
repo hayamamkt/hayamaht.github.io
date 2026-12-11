@@ -22,7 +22,7 @@
     --sub-heading-color: #e3a23b;
 
     --title-color: #2a8c82;
-    --cover-tint: 22%;
+    --cover-tint: 35%;
     --heading-band-color: rgba(42, 140, 130, 0.1);
     --sub-heading-band-color: rgba(227, 162, 59, 0.14);
 
@@ -51,7 +51,7 @@
     --sub-heading-color: #e0a84a;
 
     --title-color: #7fd8cb;
-    --cover-tint: 20%;
+    --cover-tint: 30%;
     --heading-band-color: rgba(94, 196, 182, 0.12);
     --sub-heading-band-color: rgba(224, 168, 74, 0.12);
 
@@ -108,15 +108,16 @@
 
 /* ---------- 首頁卡片：封面取色（--cover-color 由 layouts/partials/article-list/default.html 設定） ---------- */
 .article-list article {
-    // 整張卡片的漸層底：左上第一色、右下第二色，中間留卡片底色
     --cover-a: var(--cover-color, var(--accent-color));
-    --cover-b: var(--cover-color-2, var(--cover-a));
-    background-image: linear-gradient(
-        135deg,
-        color-mix(in srgb, var(--cover-a) var(--cover-tint), var(--card-background)) 0%,
-        var(--card-background) 55%,
-        color-mix(in srgb, var(--cover-b) var(--cover-tint), var(--card-background)) 100%
-    );
+
+    // 文字區頂端的漸層：封面色由上往下淡出，到標題附近就結束
+    .article-details {
+        background-image: linear-gradient(
+            to bottom,
+            color-mix(in srgb, var(--cover-a) var(--cover-tint), transparent),
+            transparent 110px
+        );
+    }
 
     // 卡片底部的標籤：封面色的淡底＋左側小圓點
     .article-list-tags {
