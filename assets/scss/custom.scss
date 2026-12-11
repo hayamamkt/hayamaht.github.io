@@ -103,3 +103,44 @@
         background: linear-gradient(transparent 60%, var(--highlight-color) 60%);
     }
 }
+
+/* ---------- 首頁卡片：封面取色（--cover-color 由 layouts/partials/article-list/default.html 設定） ---------- */
+.article-list article {
+    // 封面與內文之間的色帶
+    .article-details {
+        border-top: 5px solid var(--cover-color, var(--accent-color));
+    }
+
+    // 卡片底部的標籤：封面色的淡底＋左側小圓點
+    .article-list-tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        padding: 0 var(--card-padding) var(--card-padding);
+        margin-top: -5px;
+
+        a {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 4px 12px;
+            border-radius: 999px;
+            font-size: 1.3rem;
+            color: var(--card-text-color-main);
+            background-color: color-mix(in srgb, var(--cover-color, var(--accent-color)) 16%, transparent);
+            transition: background-color 0.3s ease;
+
+            &::before {
+                content: "";
+                width: 6px;
+                height: 6px;
+                border-radius: 50%;
+                background-color: var(--cover-color, var(--accent-color));
+            }
+
+            &:hover {
+                background-color: color-mix(in srgb, var(--cover-color, var(--accent-color)) 30%, transparent);
+            }
+        }
+    }
+}
