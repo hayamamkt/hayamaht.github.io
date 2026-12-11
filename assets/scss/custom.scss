@@ -1,0 +1,71 @@
+/*
+*   葉山的部屋 配色：湖水綠（骨架）＋琥珀黃（重點）
+*   覆寫主題 variables.scss 的變數，淺色與深色各一組。
+*/
+
+/* ---------- 淺色 ---------- */
+:root {
+    --body-background: #f2f6f5;
+
+    --accent-color: #2a8c82;
+    --accent-color-darker: #1f6e66;
+    --accent-color-text: #fff;
+
+    --link-background-color: 42, 140, 130;
+    --link-background-opacity: 0.45;
+    --link-background-opacity-hover: 0.25;
+
+    --blockquote-background-color: #fdf5e6;
+    --blockquote-border-color: #e3a23b;
+
+    --highlight-color: rgba(240, 180, 70, 0.35);
+    --sub-heading-color: #e3a23b;
+
+    --code-text-color: #b5553a;
+    --code-background-color: rgba(227, 162, 59, 0.15);
+}
+
+/* ---------- 深色 ---------- */
+:root[data-scheme="dark"] {
+    --body-background: #1e2423;
+    --card-background: #283130;
+    --card-background-selected: rgba(94, 196, 182, 0.16);
+
+    --accent-color: #5ec4b6;
+    --accent-color-darker: #46a89b;
+    --accent-color-text: #10201e;
+
+    --link-background-color: 94, 196, 182;
+    --link-background-opacity: 0.5;
+    --link-background-opacity-hover: 0.25;
+
+    --blockquote-background-color: #332d22;
+    --blockquote-border-color: #e0a84a;
+
+    --highlight-color: rgba(224, 168, 74, 0.3);
+    --sub-heading-color: #e0a84a;
+
+    --code-text-color: #f0b98a;
+    --code-background-color: rgba(224, 168, 74, 0.15);
+}
+
+/* ---------- 文章內文 ---------- */
+.article-content {
+    // 引言：琥珀色邊條
+    blockquote {
+        border-inline-start-color: var(--blockquote-border-color);
+    }
+
+    // h3 以下用琥珀色邊條，跟 h2 的湖水綠區分層級
+    h3,
+    h4,
+    h5,
+    h6 {
+        border-inline-start-color: var(--sub-heading-color);
+    }
+
+    // 粗體：螢光筆效果
+    strong {
+        background: linear-gradient(transparent 60%, var(--highlight-color) 60%);
+    }
+}
