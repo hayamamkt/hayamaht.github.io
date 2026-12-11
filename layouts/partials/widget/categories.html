@@ -1,0 +1,21 @@
+{{- /*
+    側邊欄分類（覆寫主題 widget/categories.html）
+    跟文章卡片一樣，套用 content/categories/<分類>/_index*.md 裡的 style 顏色
+*/ -}}
+{{- $context := .Context -}}
+{{- $limit := default 10 .Params.limit -}}
+<section class="widget tagCloud categoriesCloud">
+    <div class="widget-icon">
+        {{ partial "helper/icon" "categories" }}
+    </div>
+    <h2 class="widget-title section-title">{{ T "widget.categoriesCloud.title" }}</h2>
+
+    <div class="tagCloud-tags">
+        {{ range first $limit $context.Site.Taxonomies.categories.ByCount }}
+            <a href="{{ .Page.RelPermalink }}" class="font_size_{{ .Count }}"
+                {{- with .Page.Params.style }} style="background-color: {{ .background }}; color: {{ .color }};"{{ end }}>
+                {{ .Page.Title }}
+            </a>
+        {{ end }}
+    </div>
+</section>
