@@ -1,7 +1,7 @@
 {{- /*
     首頁文章卡片（覆寫主題 article-list/default.html）
-    1. 從封面挑最鮮豔的顏色（太亮、太暗的跳過）當 --cover-color，給漸層和標籤用
-    2. 卡片底部顯示標籤
+    1. 從封面挑最鮮豔的顏色（太亮、太暗的跳過）當 --cover-color，給頂端漸層用
+    2. 卡片底部顯示標籤，顏色跟側邊欄標籤雲一致（helper/tag-colors）
 */ -}}
 {{ $image := partialCached "helper/image" (dict "Context" . "Type" "articleList") .RelPermalink "articleList" }}
 
@@ -27,9 +27,10 @@
     {{ partial "article/components/header" . }}
 
     {{ with .GetTerms "tags" }}
+    {{ $tagColors := partialCached "helper/tag-colors" . site.Language.Lang }}
     <footer class="article-list-tags">
         {{ range . }}
-            <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
+            <a href="{{ .RelPermalink }}" class="tag-color-{{ index $tagColors .RelPermalink }}">{{ .LinkTitle }}</a>
         {{ end }}
     </footer>
     {{ end }}

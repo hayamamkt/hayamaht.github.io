@@ -119,45 +119,29 @@
             transparent 110px
         );
     }
+}
 
-    // 卡片底部的標籤：封面色的淡底＋左側小圓點
-    .article-list-tags {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 8px;
-        padding: 0 var(--card-padding) var(--card-padding);
-        margin-top: -5px;
+/* ---------- 首頁卡片底部的標籤：排版（顏色跟標籤雲共用，見下方） ---------- */
+.article-list-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 0 var(--card-padding) var(--card-padding);
+    margin-top: -5px;
 
-        a {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            padding: 4px 12px;
-            border-radius: 999px;
-            font-size: 1.3rem;
-            color: var(--card-text-color-main);
-            background-color: color-mix(in srgb, var(--cover-a) 22%, transparent);
-            transition: background-color 0.3s ease;
-
-            &::before {
-                content: "";
-                width: 6px;
-                height: 6px;
-                border-radius: 50%;
-                background-color: var(--cover-a);
-            }
-
-            &:hover {
-                background-color: color-mix(in srgb, var(--cover-a) 36%, transparent);
-            }
-        }
+    a {
+        padding: 4px 12px;
+        border-radius: 999px;
+        font-size: 1.3rem;
+        color: var(--card-text-color-main);
     }
 }
 
-/* ---------- 側邊欄標籤雲：依順序輪流配色（索引由 layouts/partials/widget/tag-cloud.html 算） ---------- */
+/* ---------- 標籤配色：側邊欄標籤雲＋首頁卡片標籤（編號由 layouts/partials/helper/tag-colors.html 算） ---------- */
 $tagPalette: #2a8c82, #e3a23b, #d9675b, #4a8fc7, #8a6fc0, #6aa84f, #d46a9a, #5f7d95;
 
-.tagsCloud .tagCloud-tags a {
+.tagsCloud .tagCloud-tags a,
+.article-list-tags a {
     display: inline-flex;
     align-items: center;
     gap: 8px;
