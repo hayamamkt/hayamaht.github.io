@@ -319,6 +319,14 @@ type = "tag-cloud"
   [params.widgets.homepage.params]
   limit = 10
 
+[[params.widgets.homepage]]
+type = "itchio"
+
+  [params.widgets.homepage.params]
+  id = 5472191
+  url = "https://hayamamkt.itch.io/sigiroll-chronicles"
+  name = "希戟羅戰記 Sigiroll Chronicles"
+
 [[params.widgets.page]]
 type = "toc"
 

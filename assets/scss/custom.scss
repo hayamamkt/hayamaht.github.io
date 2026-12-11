@@ -205,3 +205,19 @@ $tagPalette:
         color-mix(in srgb, var(--section-tag-color, transparent) 18%, transparent)
     );
 }
+
+/* ---------- 側邊欄 itch.io 小部件（layouts/partials/widget/itchio.html） ---------- */
+.itchio-embed {
+    display: block;
+    width: 100%;
+    aspect-ratio: 5 / 4;
+    border: 0;
+    border-radius: var(--card-border-radius);
+    box-shadow: var(--shadow-l1);
+}
+
+// 依網站目前的配色只顯示一個（隱藏的 iframe 因 loading="lazy" 不會載入）
+:root:not([data-scheme="dark"]) .itchio-dark,
+:root[data-scheme="dark"] .itchio-light {
+    display: none;
+}

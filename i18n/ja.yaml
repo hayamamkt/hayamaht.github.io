@@ -2,3 +2,9 @@
 list:
     page:
         other: "{{ .Count }} 件の記事"
+
+# 側邊欄 itch.io 小部件標題（layouts/partials/widget/itchio.html）
+widget:
+    itchio:
+        title:
+            other: マイゲーム
