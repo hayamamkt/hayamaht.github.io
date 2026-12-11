@@ -217,7 +217,7 @@ $tagPalette:
 .itchio-embed {
     display: block;
     width: 100%;
-    aspect-ratio: 5 / 4;
+    height: 167px; // itch.io 方形小部件內容固定 167px 高，iframe 再高就會在上下露出黑底
     border: 0;
     border-radius: var(--card-border-radius);
     box-shadow: var(--shadow-l1);
