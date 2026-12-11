@@ -1,0 +1,5 @@
+# Override theme translation: post count on category/tag pages (theme says "N pages")
+list:
+    page:
+        one: "{{ .Count }} post"
+        other: "{{ .Count }} posts"
