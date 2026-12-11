@@ -145,6 +145,79 @@ url = "https://www.facebook.com/hayamamkt"
 [languages.en.menus.social.params]
 icon = "brand-facebook"
 
+# ---- 日本語（網址在 /ja/ 底下）----
+[languages.ja]
+languageCode = "ja"
+languageName = "日本語"
+title = "葉山の部屋"
+weight = 4
+
+[languages.ja.params.dateFormat]
+published = "2006年1月2日"
+lastUpdated = "2006年1月2日 15:04 MST"
+
+[languages.ja.params.sidebar]
+subtitle = "プログラミングが好き。自転車に乗るのも好き。"
+
+[[languages.ja.menus.main]]
+name = "ホーム"
+url = "/"
+weight = 10
+identifier = "home"
+
+[languages.ja.menus.main.params]
+icon = "home"
+
+[[languages.ja.menus.main]]
+name = "検索"
+pageRef = "/page/search"
+weight = 20
+identifier = "search"
+
+[languages.ja.menus.main.params]
+icon = "search"
+
+[[languages.ja.menus.main]]
+name = "アーカイブ"
+pageRef = "/page/archives"
+weight = 30
+identifier = "archives"
+
+[languages.ja.menus.main.params]
+icon = "archives"
+
+[[languages.ja.menus.social]]
+identifier = "github"
+name = "GitHub"
+url = "https://github.com/hayamaht"
+
+[languages.ja.menus.social.params]
+icon = "brand-github"
+
+[[languages.ja.menus.social]]
+identifier = "twitter"
+name = "Twitter"
+url = "https://x.com/hayamamkt"
+
+[languages.ja.menus.social.params]
+icon = "brand-twitter"
+
+[[languages.ja.menus.social]]
+identifier = "instagram"
+name = "Instagram"
+url = "https://instagram.com/hayamamkt"
+
+[languages.ja.menus.social.params]
+icon = "brand-instagram"
+
+[[languages.ja.menus.social]]
+identifier = "facebook"
+name = "Facebook"
+url = "https://www.facebook.com/hayamamkt?locale=ja_JP"
+
+[languages.ja.menus.social.params]
+icon = "brand-facebook"
+
 [services.disqus]
 shortname = "hayamaht-github-io"
 
