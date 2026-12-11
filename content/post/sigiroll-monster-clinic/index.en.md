@@ -8,6 +8,8 @@ categories = ['Game Development']
 tags = ['Sigiroll Chronicles', 'Dev Log', '3D', 'Blender', 'Low Poly']
 +++
 
+> This translation is an AI draft and may read a little awkwardly.
+
 > This is a dev log for [*Sigiroll Chronicles*](/en/p/sigiroll-chronicles/), a turn-based dice battle game I'm making. The previous entry: [Seven Tries at the Skeleton, and Every Monster Goes Low Poly](/en/p/sigiroll-lowpoly/).
 
 Yesterday I made a decision that sounded breezy and turned out to be brutal: **every monster goes low poly, and nobody bounces anymore.**

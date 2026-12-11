@@ -8,6 +8,8 @@ tags = ['Sigiroll Chronicles', '開発日誌', '3D']
 image = 'sigiroll3d_low.png'
 +++
 
+> この翻訳は AI による下書きです。不自然な部分があるかもしれません。
+
 > この記事は『[シギロール戦記 Sigiroll Chronicles](/ja/p/sigiroll-chronicles/)』の開発日誌です。
 
 ## 出発点：「あれ？このゲーム、なんか面白そう！」

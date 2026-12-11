@@ -8,6 +8,8 @@ categories = ['Game Development']
 tags = ['The Game Awards', 'TGA', 'hayama.one', 'Dev Log', 'Three.js', 'Blender']
 +++
 
+> This translation is an AI draft and may read a little awkwardly.
+
 [*Sigiroll Chronicles*](/en/p/sigiroll-chronicles/) took the day off today.
 
 Not because I was lazy. I had good reasons:

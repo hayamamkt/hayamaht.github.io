@@ -8,6 +8,8 @@ tags = ['Sigiroll Chronicles', '開発日誌', '3D', 'Blender']
 image = 'mon_blender_all.jpg'
 +++
 
+> この翻訳は AI による下書きです。不自然な部分があるかもしれません。
+
 > この記事は『[シギロール戦記 Sigiroll Chronicles](/ja/p/sigiroll-chronicles/)』の開発日誌です。前回はこちら：[ミックス画風に決定、一日で 70 体のモンスターを 3D に](/ja/p/sigiroll-3d-monsters/)。
 
 前回の最後、「次にやること」には三つ書いた：エフェクトの作り直し、いくつかのモンスターの修正、そして「**Blender を使うかどうか、まだ検討中**」。

@@ -8,6 +8,8 @@ tags = ['G-EIGHT', 'Indie Games', 'Game Show']
 image = 'candy-house-demo.jpg'
 +++
 
+> This translation is an AI draft and may read a little awkwardly.
+
 The main reason for this trip to Taipei was the **G-EIGHT game show**.
 
 This is its fifth year, running December 4–6 at the Taipei Expo Park Expo Dome. I went on day one. Since it was a weekday, I figured it wouldn't be too crowded. Then, before I even got inside, I saw this:

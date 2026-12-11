@@ -8,6 +8,8 @@ tags = ['Sigiroll Chronicles', 'Dice Game', 'Playtest']
 image = 'title.png'
 +++
 
+> This translation is an AI draft and may read a little awkwardly.
+
 I've been working on a game called ***Sigiroll Chronicles***. The name is **Sigil** + **Roll**.
 
 It's still very early in development. This playtest is about answering one question: **is this gameplay actually fun, and does it work?** I'd love for you to give it a try 🎲

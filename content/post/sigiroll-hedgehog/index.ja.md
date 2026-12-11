@@ -7,6 +7,8 @@ categories = ['ゲーム開発']
 tags = ['Sigiroll Chronicles', '開発日誌', '3D', 'Blender']
 +++
 
+> この翻訳は AI による下書きです。不自然な部分があるかもしれません。
+
 > この記事は『[シギロール戦記 Sigiroll Chronicles](/ja/p/sigiroll-chronicles/)』の開発日誌です。前回はこちら：[Blender を開いて、一晩でモンスターも背景も全部入れ替えた](/ja/p/sigiroll-blender/)。
 
 この二日間は台北で [G-EIGHT を回ったり](/ja/p/g-eight-2026/)、[自転車で淡水までふらっと行ったり](/ja/p/riverside-to-tamsui/)していた。今朝は朝ごはんを食べて、友だちと少しおしゃべりしてから、バスに乗った。二日も遊んだし、そろそろゲーム作りに戻らないと 🎲

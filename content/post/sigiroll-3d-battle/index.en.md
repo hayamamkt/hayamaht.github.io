@@ -8,6 +8,8 @@ tags = ['Sigiroll Chronicles', 'Dev Log', '3D']
 image = 'battle3d_v2.jpg'
 +++
 
+> This translation is an AI draft and may read a little awkwardly.
+
 > This is a dev log for [*Sigiroll Chronicles*](/en/p/sigiroll-chronicles/), a turn-based dice battle game I'm making. The previous entry: [I Want My Dice Game in 3D, but I Know Nothing About 3D](/en/p/sigiroll-3d-style/).
 
 Last time I figured out lighting and the camera. Today's goal was bigger: **a 3D prototype of a whole dice battle**. A low poly forest, dice you can actually throw, monsters with personality, and finally, hooking it all up to the real rules of the game.

@@ -8,6 +8,8 @@ categories = ['ゲーム開発']
 tags = ['Sigiroll Chronicles', '開発日誌', '3D', 'Blender', 'Low Poly']
 +++
 
+> この翻訳は AI による下書きです。不自然な部分があるかもしれません。
+
 > この記事は『[シギロール戦記 Sigiroll Chronicles](/ja/p/sigiroll-chronicles/)』の開発日誌です。前回はこちら：[モンスターたちがそろって整形に行った日](/ja/p/sigiroll-monster-clinic/)。
 
 昨日はモンスター美容クリニック、今日はどちらかというと**モンスター性格養成講座**。

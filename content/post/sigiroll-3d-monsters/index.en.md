@@ -8,6 +8,8 @@ tags = ['Sigiroll Chronicles', 'Dev Log', '3D']
 image = 'mon3d_batch5.jpg'
 +++
 
+> This translation is an AI draft and may read a little awkwardly.
+
 > This is a dev log for [*Sigiroll Chronicles*](/en/p/sigiroll-chronicles/), a turn-based dice battle game I'm making. The previous entry: [Turning the Dice Battle into 3D (and Teaching a Bomb to Kick)](/en/p/sigiroll-3d-battle/).
 
 Last time I finished one full 3D battle, but only two monsters, the slime and the bomb, actually had 3D models. Everything else was a placeholder. Today's plan was optimistic: **lock in the art style, then move the whole game into 3D.**

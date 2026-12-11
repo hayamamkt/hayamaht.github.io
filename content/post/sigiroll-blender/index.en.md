@@ -8,6 +8,8 @@ tags = ['Sigiroll Chronicles', 'Dev Log', '3D', 'Blender']
 image = 'mon_blender_all.jpg'
 +++
 
+> This translation is an AI draft and may read a little awkwardly.
+
 > This is a dev log for [*Sigiroll Chronicles*](/en/p/sigiroll-chronicles/), a turn-based dice battle game I'm making. The previous entry: [Settling on a Mixed Art Style, and Moving 70 Monsters into 3D in One Day](/en/p/sigiroll-3d-monsters/).
 
 The last entry ended with three "next steps": redo the effects, polish a few monsters, and "**I'm still deciding whether to use Blender.**"

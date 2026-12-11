@@ -14,6 +14,7 @@ Hugo 部落格，主題 `hugo-theme-stack`（git submodule，在 `themes/`）。
 - 網址是 `/p/<slug>/`；封面用 front matter 的 `image`。
 - `date` 不能晚於現在時間（含時區 `+08:00`），否則 Hugo 不會發佈。
 - 網站是三語：中文 `index.md` 在根目錄（`/p/<slug>/`），英文 `index.en.md`、日文 `index.ja.md` 放同一個資料夾，網址是 `/en/p/<slug>/`、`/ja/p/<slug>/`，圖片共用。`categories` 英文用 `Game Development`／`Life`，日文用 `ゲーム開発`／`生活`。英文、日文版可有可無；新增選單或頁面時，`hugo.toml` 的 `languages.en`、`languages.ja` 也要一起加。
+- 英文、日文版都是 AI 翻譯，內文最上面要放一行提醒（front matter 之後）：英文 `> This translation is an AI draft and may read a little awkwardly.`，日文 `> この翻訳は AI による下書きです。不自然な部分があるかもしれません。`
 - 日文的名稱跟 hayama.one 一致（例：希戟羅戰記＝シギロール戦記、葉山的部屋＝葉山の部屋、開發日誌＝開発日誌，怪物名稱見 hayama-one-web 的 `scripts/translate.mjs`）。
 - 截圖等檔案在使用者電腦上時，請使用者直接傳進對話。
 - iPhone 照片靠 EXIF 標記旋轉，Hugo 縮圖不會套用（封面會躺著）。放進文章前先把像素轉正、拿掉 EXIF（例如 Pillow 的 `ImageOps.exif_transpose` 後不帶 EXIF 存檔），並確認沒有 GPS 定位資訊。

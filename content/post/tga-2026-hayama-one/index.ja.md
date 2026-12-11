@@ -8,6 +8,8 @@ categories = ['ゲーム開発']
 tags = ['The Game Awards', 'TGA', 'hayama.one', '開発日誌', 'Three.js', 'Blender']
 +++
 
+> この翻訳は AI による下書きです。不自然な部分があるかもしれません。
+
 今日は『[シギロール戦記](/ja/p/sigiroll-chronicles/)』（みんな「シギロール」と呼んでいる）はお休み。
 
 サボりじゃない。ちゃんと理由がある：

@@ -8,6 +8,8 @@ categories = ['ゲーム開発']
 tags = ['Sigiroll Chronicles', '開発日誌', '3D', 'Blender', 'Low Poly']
 +++
 
+> この翻訳は AI による下書きです。不自然な部分があるかもしれません。
+
 > この記事は『[シギロール戦記 Sigiroll Chronicles](/ja/p/sigiroll-chronicles/)』の開発日誌です。前回はこちら：[ガイコツを 7 回作り直して、最後は全モンスターをローポリに](/ja/p/sigiroll-lowpoly/)。
 
 昨日、かっこよさそうに見えて実はとんでもない決定をした：**全モンスターをローポリ（low poly）にして、しかももう跳ねるのは禁止。**

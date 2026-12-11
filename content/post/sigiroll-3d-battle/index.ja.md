@@ -8,6 +8,8 @@ tags = ['Sigiroll Chronicles', '開発日誌', '3D']
 image = 'battle3d_v2.jpg'
 +++
 
+> この翻訳は AI による下書きです。不自然な部分があるかもしれません。
+
 > この記事は『[シギロール戦記 Sigiroll Chronicles](/ja/p/sigiroll-chronicles/)』の開発日誌です。前回はこちら：[サイコロゲームを 3D にしたい、でも 3D はまったくわからない](/ja/p/sigiroll-3d-style/)。
 
 前回は光とカメラを手探りした。今日の目標はもっと大きい：**サイコロバトル全体を 3D で試作する**。low poly の森、投げられるサイコロ、個性のあるモンスター、そして最後に元のゲームの本物のルールにつなぐ。
