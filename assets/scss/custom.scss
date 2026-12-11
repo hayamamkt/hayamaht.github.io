@@ -111,8 +111,9 @@
 .article-list article {
     --cover-a: var(--cover-color, var(--accent-color));
 
-    // 文字區頂端的漸層：封面色由上往下淡出，到標題附近就結束
+    // 封面下方 5px 色帶＋文字區頂端的漸層（封面色由上往下淡出，到標題附近就結束）
     .article-details {
+        border-top: 5px solid var(--cover-a);
         background-image: linear-gradient(
             to bottom,
             color-mix(in srgb, var(--cover-a) var(--cover-tint), transparent),
