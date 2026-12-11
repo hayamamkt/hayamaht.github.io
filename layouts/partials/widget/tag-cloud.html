@@ -1,11 +1,10 @@
 {{- /*
     側邊欄標籤雲（覆寫主題 widget/tag-cloud.html）
-    依排列順序輪流套用 8 色調色盤（tag-color-0 ~ 7），相鄰標籤不會撞色，
-    新標籤不用另外設定。調色盤在 assets/scss/custom.scss。
+    顏色編號由 helper/tag-colors 統一計算（跟首頁卡片的標籤同色）。
 */ -}}
 {{- $context := .Context -}}
 {{- $limit := default 10 .Params.limit -}}
-{{- $paletteSize := 8 -}}
+{{- $tagColors := partialCached "helper/tag-colors" . site.Language.Lang -}}
 <section class="widget tagCloud tagsCloud">
     <div class="widget-icon">
         {{ partial "helper/icon" "tag" }}
@@ -13,9 +12,8 @@
     <h2 class="widget-title section-title">{{ T "widget.tagCloud.title" }}</h2>
 
     <div class="tagCloud-tags">
-        {{ range $i, $tag := first $limit $context.Site.Taxonomies.tags.ByCount }}
-            {{- $colorIndex := mod $i $paletteSize -}}
-            <a href="{{ .Page.RelPermalink }}" class="font_size_{{ .Count }} tag-color-{{ $colorIndex }}">
+        {{ range first $limit $context.Site.Taxonomies.tags.ByCount }}
+            <a href="{{ .Page.RelPermalink }}" class="font_size_{{ .Count }} tag-color-{{ index $tagColors .Page.RelPermalink }}">
                 {{ .Page.Title }}
             </a>
         {{ end }}
