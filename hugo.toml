@@ -224,7 +224,7 @@ shortname = "hayamaht-github-io"
 [services.googleAnalytics]
 
 [pagination]
-pagerSize = 3
+pagerSize = 10
 
 [permalinks]
 post = "/p/:slug/"

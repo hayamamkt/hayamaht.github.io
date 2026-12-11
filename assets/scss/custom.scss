@@ -21,6 +21,10 @@
     --highlight-color: rgba(240, 180, 70, 0.35);
     --sub-heading-color: #e3a23b;
 
+    --title-color: #2a8c82;
+    --heading-band-color: rgba(42, 140, 130, 0.1);
+    --sub-heading-band-color: rgba(227, 162, 59, 0.14);
+
     --code-text-color: #b5553a;
     --code-background-color: rgba(227, 162, 59, 0.15);
 }
@@ -45,8 +49,23 @@
     --highlight-color: rgba(224, 168, 74, 0.3);
     --sub-heading-color: #e0a84a;
 
+    --title-color: #7fd8cb;
+    --heading-band-color: rgba(94, 196, 182, 0.12);
+    --sub-heading-band-color: rgba(224, 168, 74, 0.12);
+
     --code-text-color: #f0b98a;
     --code-background-color: rgba(224, 168, 74, 0.15);
+}
+
+/* ---------- 文章標題（首頁卡片與內頁） ---------- */
+.article-title a,
+.article-title a:hover {
+    color: var(--title-color);
+}
+
+/* ---------- 分類標籤：顏色寫在 content/categories/<分類>/_index*.md ---------- */
+.article-category a:hover {
+    filter: brightness(1.1);
 }
 
 /* ---------- 文章內文 ---------- */
@@ -56,11 +75,26 @@
         border-inline-start-color: var(--blockquote-border-color);
     }
 
-    // h3 以下用琥珀色邊條，跟 h2 的湖水綠區分層級
+    // 標題整條色帶：h2 湖水綠，h3 以下琥珀黃
+    h2,
     h3,
     h4,
     h5,
     h6 {
+        margin-inline-end: calc(var(--card-padding) * -1);
+        padding-inline-end: var(--card-padding);
+        padding-block: 0.4em;
+    }
+
+    h2 {
+        background-color: var(--heading-band-color);
+    }
+
+    h3,
+    h4,
+    h5,
+    h6 {
+        background-color: var(--sub-heading-band-color);
         border-inline-start-color: var(--sub-heading-color);
     }
 
