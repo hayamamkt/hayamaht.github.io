@@ -1,13 +1,13 @@
 {{- /*
     首頁文章卡片（覆寫主題 article-list/default.html）
-    1. 從封面挑最鮮豔的顏色當 --cover-color（太亮、太暗的跳過），給色帶和標籤用
+    1. 從封面挑最鮮豔的兩個顏色（太亮、太暗的跳過）當 --cover-color、--cover-color-2，給漸層和標籤用
     2. 卡片底部顯示標籤
 */ -}}
 {{ $image := partialCached "helper/image" (dict "Context" . "Type" "articleList") .RelPermalink "articleList" }}
 
-{{ $coverColor := "" }}
+{{- /* 封面主色依彩度排序，取最鮮豔的兩個 */ -}}
+{{ $candidates := slice }}
 {{ with $image.resource }}
-    {{ $best := -1 }}
     {{ range .Colors }}
         {{ if and (ge .Luminance 0.08) (le .Luminance 0.7) }}
             {{ $hex := strings.TrimPrefix "#" .ColorHex }}
@@ -15,16 +15,17 @@
             {{ $g := int (printf "0x%s" (substr $hex 2 2)) }}
             {{ $b := int (printf "0x%s" (substr $hex 4 2)) }}
             {{ $chroma := sub (math.Max $r $g $b) (math.Min $r $g $b) }}
-            {{ if gt $chroma $best }}
-                {{ $best = $chroma }}
-                {{ $coverColor = .ColorHex }}
-            {{ end }}
+            {{ $candidates = $candidates | append (dict "hex" .ColorHex "chroma" $chroma) }}
         {{ end }}
     {{ end }}
 {{ end }}
+{{ $candidates = sort $candidates "chroma" "desc" }}
+{{ $color1 := (index $candidates 0).hex | default "" }}
+{{ $color2 := "" }}
+{{ if gt (len $candidates) 1 }}{{ $color2 = (index $candidates 1).hex }}{{ end }}
 
 <article class="{{ if $image.exists }}has-image{{ end }}"
-    {{- with $coverColor }} style="--cover-color: {{ . | safeCSS }}"{{ end }}>
+    {{- with $color1 }} style="--cover-color: {{ . | safeCSS }};{{ with $color2 }} --cover-color-2: {{ . | safeCSS }};{{ end }}"{{ end }}>
     {{ partial "article/components/header" . }}
 
     {{ with .GetTerms "tags" }}
