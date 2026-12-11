@@ -138,7 +138,12 @@
 }
 
 /* ---------- 標籤配色：側邊欄標籤雲＋首頁卡片標籤（編號由 layouts/partials/helper/tag-colors.html 算） ---------- */
-$tagPalette: #2a8c82, #e3a23b, #d9675b, #4a8fc7, #8a6fc0, #6aa84f, #d46a9a, #5f7d95;
+// 24 色：從湖水綠（色相 174°）開始，每色轉 105°（飽和度 55%、亮度 50%），相鄰兩色差異大
+$tagPalette:
+    #39c6b8, #9539c6, #c67139, #39c64e, #3947c6, #c6396a,
+    #8ec639, #39b1c6, #b839c6, #c69539, #39c671, #4e39c6,
+    #c63947, #6ac639, #398ec6, #c639b1, #c6b839, #39c695,
+    #7139c6, #c64e39, #47c639, #396ac6, #c6398e, #b1c639;
 
 .tagsCloud .tagCloud-tags a,
 .article-list-tags a {

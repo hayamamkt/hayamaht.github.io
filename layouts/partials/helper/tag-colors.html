@@ -1,12 +1,12 @@
 {{- /*
-    標籤配色表：標籤頁網址 → 顏色編號（0 ~ 7）
+    標籤配色表：標籤頁網址 → 顏色編號（0 ~ 23）
     依文章數排序後輪流套用調色盤，跟側邊欄標籤雲的順序一致，
     所以同一個標籤在標籤雲和首頁卡片上會是同一個顏色。
     用法：{{ $colors := partialCached "helper/tag-colors" . site.Language.Lang }}
           {{ index $colors .RelPermalink }}
     調色盤在 assets/scss/custom.scss 的 $tagPalette。
 */ -}}
-{{- $paletteSize := 8 -}}
+{{- $paletteSize := 24 -}}{{- /* 要跟 $tagPalette 的顏色數一致 */ -}}
 {{- $colors := dict -}}
 {{- range $i, $tag := site.Taxonomies.tags.ByCount -}}
     {{- $colors = merge $colors (dict $tag.Page.RelPermalink (mod $i $paletteSize)) -}}
