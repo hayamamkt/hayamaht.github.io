@@ -74,21 +74,31 @@
 
 - 2026-11-29：https://blog.hayama.one/p/sigiroll-chronicles/
   - 英文版：https://blog.hayama.one/en/p/sigiroll-chronicles/
+  - 日文版：https://blog.hayama.one/ja/p/sigiroll-chronicles/
 - 2026-11-30：https://blog.hayama.one/p/sigiroll-3d-style/（開發日誌：想把骰子遊戲變 3D）
   - 英文版：https://blog.hayama.one/en/p/sigiroll-3d-style/
+  - 日文版：https://blog.hayama.one/ja/p/sigiroll-3d-style/
 - 2026-12-01：https://blog.hayama.one/p/sigiroll-3d-battle/（開發日誌：把骰子戰鬥做成 3D、炸彈蟲改名炸彈怪）
   - 英文版：https://blog.hayama.one/en/p/sigiroll-3d-battle/
+  - 日文版：https://blog.hayama.one/ja/p/sigiroll-3d-battle/
 - 2026-12-02：https://blog.hayama.one/p/sigiroll-3d-monsters/（開發日誌：定案混搭畫風、怪物全面 3D 化）
   - 英文版：https://blog.hayama.one/en/p/sigiroll-3d-monsters/
+  - 日文版：https://blog.hayama.one/ja/p/sigiroll-3d-monsters/
 - 2026-12-03：https://blog.hayama.one/p/sigiroll-blender/（開發日誌：用 Blender 把怪物和背景全部換掉）
   - 英文版：https://blog.hayama.one/en/p/sigiroll-blender/
+  - 日文版：https://blog.hayama.one/ja/p/sigiroll-blender/
 - 2026-12-06：https://blog.hayama.one/p/sigiroll-hedgehog/（開發日誌：定下希戟羅風、刺蝟修成麻糬、骷髏第一版翻車）
   - 英文版：https://blog.hayama.one/en/p/sigiroll-hedgehog/
+  - 日文版：https://blog.hayama.one/ja/p/sigiroll-hedgehog/
 - 2026-12-07：https://blog.hayama.one/p/sigiroll-lowpoly/（開發日誌：骷髏重做成食人花安全帽、全部怪物改低面數、哥布林偷竊）
   - 英文版：https://blog.hayama.one/en/p/sigiroll-lowpoly/
+  - 日文版：https://blog.hayama.one/ja/p/sigiroll-lowpoly/
 - 2026-12-08：https://blog.hayama.one/p/sigiroll-monster-clinic/（開發日誌：稻草人、史萊姆、骯髒哥布林、寶箱怪、炸彈怪改低面數，桌機版改橫的）
   - 英文版：https://blog.hayama.one/en/p/sigiroll-monster-clinic/
+  - 日文版：https://blog.hayama.one/ja/p/sigiroll-monster-clinic/
 - 2026-12-09：https://blog.hayama.one/p/sigiroll-new-tricks/（開發日誌：巨大寶箱怪、狂暴哥布林換新造型＋新招保密，黑線改只描外框，樹精改低面數）
   - 英文版：https://blog.hayama.one/en/p/sigiroll-new-tricks/
+  - 日文版：https://blog.hayama.one/ja/p/sigiroll-new-tricks/
 - 2026-12-10：https://blog.hayama.one/p/sigiroll-rock-golem/（開發日誌：骷髏散成骨頭堆＋捕蠅草逃走、樹精改成四種樹、石怪轉生成石頭人）
   - 英文版：https://blog.hayama.one/en/p/sigiroll-rock-golem/
+  - 日文版：https://blog.hayama.one/ja/p/sigiroll-rock-golem/

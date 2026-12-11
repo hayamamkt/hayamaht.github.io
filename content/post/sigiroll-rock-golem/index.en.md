@@ -8,6 +8,8 @@ categories = ['Game Development']
 tags = ['Sigiroll Chronicles', 'Dev Log', '3D', 'Blender', 'Low Poly', 'Shader']
 +++
 
+> This translation is an AI draft and may read a little awkwardly.
+
 > This is a dev log for [*Sigiroll Chronicles*](/en/p/sigiroll-chronicles/), a turn-based dice battle game I'm making. The previous entry: [The Mimic Goes Posh, and the Goblin Finally Gets Angry](/en/p/sigiroll-new-tricks/).
 
 Today got a little out of hand. In the morning I set up a whiteboard listing every 3D monster that still needs work: 8 done, 28 not yet converted to low poly, and a handful that are done but still have small issues. One look at that "28" and I knew I couldn't stop at one monster today.

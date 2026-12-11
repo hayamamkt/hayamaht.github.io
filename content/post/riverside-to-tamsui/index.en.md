@@ -8,6 +8,8 @@ tags = ['Taipei', 'Tamsui', 'Cycling', 'Ramen']
 image = 'tamsui-bridge.jpg'
 +++
 
+> This translation is an AI draft and may read a little awkwardly.
+
 After a full day at [G-EIGHT](/en/p/g-eight-2026/), I was wiped out, and slept until **7:20** this morning.
 
 That doesn't sound late? These days I'm used to getting up at 6:00, so for me that counts as sleeping in 😴

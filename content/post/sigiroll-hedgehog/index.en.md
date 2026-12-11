@@ -7,6 +7,8 @@ categories = ['Game Development']
 tags = ['Sigiroll Chronicles', 'Dev Log', '3D', 'Blender']
 +++
 
+> This translation is an AI draft and may read a little awkwardly.
+
 > This is a dev log for [*Sigiroll Chronicles*](/en/p/sigiroll-chronicles/), a turn-based dice battle game I'm making. The previous entry: [Opening Blender and Replacing Every Monster and Background in One Evening](/en/p/sigiroll-blender/).
 
 I spent the last two days in Taipei, [visiting G-EIGHT](/en/p/g-eight-2026/) and [cycling my way to Tamsui](/en/p/riverside-to-tamsui/). This morning I had breakfast, chatted with a friend for a while, then caught my ride. Two days of fun is enough. Time to get back to the game 🎲
