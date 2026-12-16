@@ -102,3 +102,9 @@
 - 2026-12-10：https://blog.hayama.one/p/sigiroll-rock-golem/（開發日誌：骷髏散成骨頭堆＋捕蠅草逃走、樹精改成四種樹、石怪轉生成石頭人）
   - 英文版：https://blog.hayama.one/en/p/sigiroll-rock-golem/
   - 日文版：https://blog.hayama.one/ja/p/sigiroll-rock-golem/
+- 2026-12-15：https://blog.hayama.one/p/sigiroll-first-look/（開發日誌：沒見過的怪物情報分三段看到、初見挑戰保密）
+  - 英文版：https://blog.hayama.one/en/p/sigiroll-first-look/
+  - 日文版：https://blog.hayama.one/ja/p/sigiroll-first-look/
+- 2026-12-16：https://blog.hayama.one/p/girl-pick-dice/（主角是小女孩試作；文末一段是希戟羅的初見規則做進 2D 版）
+  - 英文版：https://blog.hayama.one/en/p/girl-pick-dice/
+  - 日文版：https://blog.hayama.one/ja/p/girl-pick-dice/
