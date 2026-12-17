@@ -108,3 +108,6 @@
 - 2026-12-16：https://blog.hayama.one/p/girl-pick-dice/（主角是小女孩試作；文末一段是希戟羅的初見規則做進 2D 版）
   - 英文版：https://blog.hayama.one/en/p/girl-pick-dice/
   - 日文版：https://blog.hayama.one/ja/p/girl-pick-dice/
+- 2026-12-17：https://blog.hayama.one/p/sigiroll-island-guests/（開發日誌：三隻怪物匯出給 hayama.one 的島，島上做什麼是驚喜；經濟規則翻新，材質、符號新效果保密）
+  - 英文版：https://blog.hayama.one/en/p/sigiroll-island-guests/
+  - 日文版：https://blog.hayama.one/ja/p/sigiroll-island-guests/
