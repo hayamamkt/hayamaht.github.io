@@ -19,7 +19,7 @@
 
 - 正式名稱：《希戟羅戰記 Sigiroll Chronicles》（英文結尾有 s）
 - 試玩：https://hayamamkt.itch.io/sigiroll-chronicles
-- 問卷：https://forms.gle/inYmWGE49dwsY4sH9
+- 問卷：已關閉（2026-12-20）。文章結尾不要再放「itch.io 試玩＋填問卷」那段，中英日三語都一樣。
 - 英文用詞（以遊戲翻譯檔為準，2026-11-30 確認）：骰塔 Tower、碎片 Shards、門檻 Threshold、日月雙子 Sun & Moon Twins、鐵壁巨像 Bulwark Colossus、炸彈怪 Bomb Monster、大炸彈怪 Big Bomb Monster、炸彈怪王 Bomb Monster King（12/8 從「炸彈蟲 Bomb Bug」改名）
 
 ## 一句話介紹
