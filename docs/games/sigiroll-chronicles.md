@@ -111,3 +111,6 @@
 - 2026-12-17：https://blog.hayama.one/p/sigiroll-island-guests/（開發日誌：三隻怪物匯出給 hayama.one 的島，島上做什麼是驚喜；經濟規則翻新，材質、符號新效果保密）
   - 英文版：https://blog.hayama.one/en/p/sigiroll-island-guests/
   - 日文版：https://blog.hayama.one/ja/p/sigiroll-island-guests/
+- 2026-12-18：https://blog.hayama.one/p/sigiroll-until-you-win/（開發日誌：初見規則定案，打贏前都算初見、門檻要有中有沒中、圖鑑挑戰頁；挑戰內容、眼睛隱藏效果保密）
+  - 英文版：https://blog.hayama.one/en/p/sigiroll-until-you-win/
+  - 日文版：https://blog.hayama.one/ja/p/sigiroll-until-you-win/
