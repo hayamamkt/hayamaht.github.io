@@ -114,3 +114,6 @@
 - 2026-12-18：https://blog.hayama.one/p/sigiroll-until-you-win/（開發日誌：初見規則定案，打贏前都算初見、門檻要有中有沒中、圖鑑挑戰頁；挑戰內容、眼睛隱藏效果保密）
   - 英文版：https://blog.hayama.one/en/p/sigiroll-until-you-win/
   - 日文版：https://blog.hayama.one/ja/p/sigiroll-until-you-win/
+- 2026-12-19：https://blog.hayama.one/p/sigiroll-lamppost/（開發日誌：新敵人路燈怪、材質開放順序重排、史萊姆每種材質一隻用核心分；路燈怪戰鬥規則、核心特性保密）
+  - 英文版：https://blog.hayama.one/en/p/sigiroll-lamppost/
+  - 日文版：https://blog.hayama.one/ja/p/sigiroll-lamppost/
