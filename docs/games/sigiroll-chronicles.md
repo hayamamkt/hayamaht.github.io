@@ -117,3 +117,6 @@
 - 2026-12-19：https://blog.hayama.one/p/sigiroll-lamppost/（開發日誌：新敵人路燈怪、材質開放順序重排、史萊姆每種材質一隻用核心分；路燈怪戰鬥規則、核心特性保密）
   - 英文版：https://blog.hayama.one/en/p/sigiroll-lamppost/
   - 日文版：https://blog.hayama.one/ja/p/sigiroll-lamppost/
+- 2026-12-20：https://blog.hayama.one/p/sigiroll-ui-cleanup/（開發日誌：3D 戰鬥 UI 分三堆大掃除、3D 骰子改成轉到對的面；截圖中眼睛隱藏效果的文字已模糊）
+  - 英文版：https://blog.hayama.one/en/p/sigiroll-ui-cleanup/
+  - 日文版：https://blog.hayama.one/ja/p/sigiroll-ui-cleanup/
