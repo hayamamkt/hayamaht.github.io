@@ -120,3 +120,6 @@
 - 2026-12-20：https://blog.hayama.one/p/sigiroll-ui-cleanup/（開發日誌：3D 戰鬥 UI 分三堆大掃除、3D 骰子改成轉到對的面；截圖中眼睛隱藏效果的文字已模糊）
   - 英文版：https://blog.hayama.one/en/p/sigiroll-ui-cleanup/
   - 日文版：https://blog.hayama.one/ja/p/sigiroll-ui-cleanup/
+- 2026-12-23：https://blog.hayama.one/p/sigiroll-newbie/（開發日誌：新手開局、多丟骰子三段教學與「可能會摔壞」紅牌、骰子多時的試作、稻草人帽子挖空）
+  - 英文版：https://blog.hayama.one/en/p/sigiroll-newbie/
+  - 日文版：https://blog.hayama.one/ja/p/sigiroll-newbie/
