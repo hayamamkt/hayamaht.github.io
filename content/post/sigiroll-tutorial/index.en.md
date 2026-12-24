@@ -76,6 +76,20 @@ This is the first lesson where HP shows up in the top-left, and it only shows ho
 
 The die rolls for 3 seconds the first time, with the camera moving in, and gets faster after that. If it's too slow, press Enter to fast-forward.
 
+## Bonus: the Works Museum on the hayama.one island
+
+Around noon I snuck off to build a new house on the little island of my website, [hayama.one](https://hayama.one/): the **Works Museum**, the entrance to the portfolio page.
+
+I wanted it to feel like a museum but still fit in with the other houses on the island, so it's a small museum with a glass dome, white columns and a red roof. The four banners on the front are the four galleries: software, games, websites and graphics, numbered the same as on the portfolio page. I'd planned stone lions by the door, but in the end they became two stone slimes 🟦
+
+![The Works Museum](museum_preview.jpg)
+
+At night the dome and windows light up:
+
+![The museum lit up at night](museum_night.jpg)
+
+There's a ring of trees around it, with the ones in front kept low so they don't block the door and banners, and it has its own comments when you take photos on the island. It's live now, so feel free to visit.
+
 ## Still to do
 
 - When several monsters attack in turn, you wait almost 7 seconds. I'll decide how fast it should be after playing it myself.
