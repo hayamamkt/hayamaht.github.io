@@ -123,3 +123,6 @@
 - 2026-12-23：https://blog.hayama.one/p/sigiroll-newbie/（開發日誌：新手開局、多丟骰子三段教學與「可能會摔壞」紅牌、骰子多時的試作、稻草人帽子挖空）
   - 英文版：https://blog.hayama.one/en/p/sigiroll-newbie/
   - 日文版：https://blog.hayama.one/ja/p/sigiroll-newbie/
+- 2026-12-24：https://blog.hayama.one/p/sigiroll-tutorial/（開發日誌：3D 戰鬥 UI 用新手眼光再整理、怪物打你的提示、教學三課；龍的招式截圖、路燈怪規則、陳列館沒寫）
+  - 英文版：https://blog.hayama.one/en/p/sigiroll-tutorial/
+  - 日文版：https://blog.hayama.one/ja/p/sigiroll-tutorial/
