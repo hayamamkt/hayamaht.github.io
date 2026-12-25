@@ -126,3 +126,6 @@
 - 2026-12-24：https://blog.hayama.one/p/sigiroll-tutorial/（開發日誌：3D 戰鬥 UI 用新手眼光再整理、怪物打你的提示、教學三課；龍的招式截圖、路燈怪規則沒寫；番外寫 hayama.one 作品陳列館）
   - 英文版：https://blog.hayama.one/en/p/sigiroll-tutorial/
   - 日文版：https://blog.hayama.one/ja/p/sigiroll-tutorial/
+- 2026-12-25：https://blog.hayama.one/p/sigiroll-lessons/（開發日誌：骰子精靈的表情、教學第 3～7 課、門檻改名防禦與新規則、七個數值新圖示；眼睛隱藏效果、小哲、許願石塔沒寫）
+  - 英文版：https://blog.hayama.one/en/p/sigiroll-lessons/
+  - 日文版：https://blog.hayama.one/ja/p/sigiroll-lessons/
