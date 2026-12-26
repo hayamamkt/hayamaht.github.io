@@ -129,3 +129,6 @@
 - 2026-12-25：https://blog.hayama.one/p/sigiroll-lessons/（開發日誌：骰子精靈的表情、教學第 3～7 課、門檻改名防禦與新規則、七個數值新圖示；眼睛隱藏效果、小哲、許願石塔沒寫）
   - 英文版：https://blog.hayama.one/en/p/sigiroll-lessons/
   - 日文版：https://blog.hayama.one/ja/p/sigiroll-lessons/
+- 2026-12-26：https://blog.hayama.one/p/sigiroll-life-die/（開發日誌：小火苗、被打只演一次、尖角黑線、血量骰、打中改用圖；血滴放血量槽的隱藏效果、希戟羅之塔沒寫）
+  - 英文版：https://blog.hayama.one/en/p/sigiroll-life-die/
+  - 日文版：https://blog.hayama.one/ja/p/sigiroll-life-die/
