@@ -76,3 +76,7 @@ Since the dialogue box moved to the bottom, I also cleaned up how talking works:
 - Whether to use on-screen dice in regular battles too is still undecided.
 
 Today's lesson: smooth on the computer doesn't mean smooth on the phone. Pick it up and play it once, and nothing stays hidden 📱
+
+## Same-night postscript
+
+After this post went out, I did one more round of changes. In Lesson 8 you no longer choose: the sword and fire are thrown together, and the goblin's HP went up from 5 to 7. The blue dice are now 3D, and when a die stops, it lies down flat like it should. Opening it on the iPhone, the time the phone itself recorded dropped from 38.6 seconds to 23.9 seconds.
