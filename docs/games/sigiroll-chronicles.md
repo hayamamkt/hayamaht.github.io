@@ -135,3 +135,6 @@
 - 2026-12-27：https://blog.hayama.one/p/sigiroll-real-slash/（開發日誌：劍真的砍、快 5 點砍兩刀、沒打中／被擋住分開演、補血 +1、第 1～4 課也換、選課畫面；寶箱怪山洞沒寫）
   - 英文版：https://blog.hayama.one/en/p/sigiroll-real-slash/
   - 日文版：https://blog.hayama.one/ja/p/sigiroll-real-slash/
+- 2026-12-28：https://blog.hayama.one/p/sigiroll-one-take/（開發日誌：台詞表、教學第 1～8 課接成一段、iPhone 試玩與卡頓、骰子直接丟在畫面上、對話整理與臉部特寫）
+  - 英文版：https://blog.hayama.one/en/p/sigiroll-one-take/
+  - 日文版：https://blog.hayama.one/ja/p/sigiroll-one-take/
