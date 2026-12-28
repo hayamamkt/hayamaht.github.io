@@ -132,3 +132,6 @@
 - 2026-12-26：https://blog.hayama.one/p/sigiroll-life-die/（開發日誌：小火苗、被打只演一次、尖角黑線、血量骰、打中改用圖；血滴放血量槽的隱藏效果、希戟羅之塔沒寫）
   - 英文版：https://blog.hayama.one/en/p/sigiroll-life-die/
   - 日文版：https://blog.hayama.one/ja/p/sigiroll-life-die/
+- 2026-12-27：https://blog.hayama.one/p/sigiroll-real-slash/（開發日誌：劍真的砍、快 5 點砍兩刀、沒打中／被擋住分開演、補血 +1、第 1～4 課也換、選課畫面；寶箱怪山洞沒寫）
+  - 英文版：https://blog.hayama.one/en/p/sigiroll-real-slash/
+  - 日文版：https://blog.hayama.one/ja/p/sigiroll-real-slash/
