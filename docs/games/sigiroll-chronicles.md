@@ -138,6 +138,6 @@
 - 2026-12-28：https://blog.hayama.one/p/sigiroll-one-take/（開發日誌：台詞表、教學第 1～8 課接成一段、iPhone 試玩與卡頓、骰子直接丟在畫面上、對話整理與臉部特寫）
   - 英文版：https://blog.hayama.one/en/p/sigiroll-one-take/
   - 日文版：https://blog.hayama.one/ja/p/sigiroll-one-take/
-- 2026-12-29：https://blog.hayama.one/p/sigiroll-battle-dice/（開發日誌：一般戰鬥骰子壓在畫面上、第 8 課精靈擋最後一擊、手機版等待畫面噗溜、開啟瘦身與 iPhone 試開；英日版沒寫噗溜名字）
+- 2026-12-29：https://blog.hayama.one/p/sigiroll-battle-dice/（開發日誌：一般戰鬥骰子壓在畫面上、第 8 課精靈擋最後一擊、手機版等待畫面噗溜、開啟瘦身與 iPhone 試開；噗溜英文 Puliu、日文 プリウ）
   - 英文版：https://blog.hayama.one/en/p/sigiroll-battle-dice/
   - 日文版：https://blog.hayama.one/ja/p/sigiroll-battle-dice/

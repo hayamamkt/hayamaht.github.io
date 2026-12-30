@@ -1,6 +1,6 @@
 +++
 title = 'Dev Log: Dice on Screen in Regular Battles Too'
-description = 'The tutorial trick of throwing dice right onto the screen moves into regular battles today. In Lesson 8 the fairy now blocks the final hit for you, the phone version gets a little bouncing character on the loading screen, and the startup download slims down again.'
+description = 'The tutorial trick of throwing dice right onto the screen moves into regular battles today. In Lesson 8 the fairy now blocks the final hit for you, the phone version gets Puliu bouncing on the loading screen, and the startup download slims down again.'
 slug = 'sigiroll-battle-dice'
 date = '2026-12-29T20:30:00+08:00'
 image = 'battle_dice.jpg'
@@ -34,7 +34,7 @@ I picked this line from a few options. One small detail to watch: the "+1" heals
 
 ## Phone version: company while you wait
 
-The phone web version takes a moment to open, and before there was just a "Please wait". Now there's a little bouncing character on the loading screen, and it keeps bouncing even while the game is busy. It goes away only when the game is ready, and if the game fails to open, it goes away too so you can see the error.
+The phone web version takes a moment to open, and before there was just a "Please wait". Now Puliu bounces on the loading screen, and keeps bouncing even while the game is busy. It goes away only when the game is ready, and if the game fails to open, it goes away too so you can see the error.
 
 ## Startup slims down again
 
@@ -50,6 +50,6 @@ That's it for startup speed today. Time to call it a day.
 
 - Faster startup would be great; when there's time, I'll take on the "secretly draw everything once" chunk.
 - The latest Lessons 2–8 haven't been played on a phone yet.
-- Whether the bouncing character keeps bouncing on the phone, and whether the sound is right, isn't confirmed yet.
+- Whether Puliu keeps bouncing on the phone, and whether the sound is right, isn't confirmed yet.
 
 Today's lesson: when something works well, use it everywhere 🎲
