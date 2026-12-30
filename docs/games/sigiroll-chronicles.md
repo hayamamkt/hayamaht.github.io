@@ -141,3 +141,6 @@
 - 2026-12-29：https://blog.hayama.one/p/sigiroll-battle-dice/（開發日誌：一般戰鬥骰子壓在畫面上、第 8 課精靈擋最後一擊、手機版等待畫面噗溜、開啟瘦身與 iPhone 試開；噗溜英文 Puliu、日文 プリウ）
   - 英文版：https://blog.hayama.one/en/p/sigiroll-battle-dice/
   - 日文版：https://blog.hayama.one/ja/p/sigiroll-battle-dice/
+- 2026-12-30：https://blog.hayama.one/p/sigiroll-new-rules/（開發日誌短文：3D 正式戰鬥改用教學新規則；當天其餘是外層遊戲，沒寫、沒放圖）
+  - 英文版：https://blog.hayama.one/en/p/sigiroll-new-rules/
+  - 日文版：https://blog.hayama.one/ja/p/sigiroll-new-rules/
